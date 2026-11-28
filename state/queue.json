@@ -2686,10 +2686,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: Arabic and English render cleanly, rain-leaves background has no people, ref 2:284/2:285 matches",
       "created": "2026-11-26T10:35:12+00:00",
-      "reviewed": "2026-11-26T12:38:41+00:00"
+      "reviewed": "2026-11-26T12:38:41+00:00",
+      "posted": "2026-11-28T23:12:54+00:00",
+      "ig_media_id": "17867157960693693",
+      "permalink": "https://www.instagram.com/reel/DgTZ9ZGAbpk/"
     },
     {
       "id": "20261126-103523-dua",
@@ -5633,6 +5636,18 @@
       "reason": null,
       "posted": "2026-11-28T20:14:27+00:00",
       "late_min": 14
+    },
+    "2026-11-29 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261126-103459-ayah",
+      "title": "Surah Al-Baqarah 2:284-285 · Mishary Alafasy",
+      "tries": 1,
+      "started": "2026-11-28T23:09:01+00:00",
+      "at": "2026-11-29T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-11-28T23:12:54+00:00",
+      "late_min": 12
     }
   },
   "last_auto": "2026-11-28"
