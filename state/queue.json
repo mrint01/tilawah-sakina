@@ -2652,10 +2652,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: Arabic clean, layout fine, answers match Al-Infitar and Ash-Sharh",
       "created": "2026-11-26T02:54:26+00:00",
-      "reviewed": "2026-11-26T03:38:26+00:00"
+      "reviewed": "2026-11-26T03:38:26+00:00",
+      "posted": "2026-11-28T20:14:27+00:00",
+      "ig_media_id": "18232711882330094",
+      "permalink": "https://www.instagram.com/reel/DgTFh_9T1zh/"
     },
     {
       "id": "20261126-103459-ayah",
@@ -5618,6 +5621,18 @@
       "reason": null,
       "posted": "2026-11-28T17:07:08+00:00",
       "late_min": 7
+    },
+    "2026-11-28 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261126-025417-quiz",
+      "title": "Guess the surah · easy · Al-Qari'ah, Al-Balad, Al-Infitar, Ash-Sharh, Al-Masad",
+      "tries": 1,
+      "started": "2026-11-28T20:11:43+00:00",
+      "at": "2026-11-28T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-11-28T20:14:27+00:00",
+      "late_min": 14
     }
   },
   "last_auto": "2026-11-28"
