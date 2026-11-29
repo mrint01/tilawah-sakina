@@ -2714,10 +2714,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: arch, Arabic dua and English fit inside, source and handle present",
       "created": "2026-11-26T10:35:27+00:00",
-      "reviewed": "2026-11-26T12:38:42+00:00"
+      "reviewed": "2026-11-26T12:38:42+00:00",
+      "posted": "2026-11-29T06:00:14+00:00",
+      "ig_media_id": "17916304101557847",
+      "permalink": "https://www.instagram.com/reel/DgUInfbBFGJ/"
     },
     {
       "id": "20261127-024731-ayah",
@@ -5827,6 +5830,18 @@
       "reason": null,
       "posted": "2026-11-28T23:12:54+00:00",
       "late_min": 12
+    },
+    "2026-11-29 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261126-103523-dua",
+      "title": "Dua after salah · O Allah, help me to remember You, to thank…",
+      "tries": 1,
+      "started": "2026-11-29T05:58:14+00:00",
+      "at": "2026-11-29T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-11-29T06:00:14+00:00",
+      "late_min": 60
     }
   },
   "last_auto": "2026-11-29"
