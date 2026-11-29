@@ -2853,10 +2853,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: 6 sampled frames clean, answer frame green A Al-Waqi'ah matches",
       "created": "2026-11-27T02:50:28+00:00",
-      "reviewed": "2026-11-27T03:38:30+00:00"
+      "reviewed": "2026-11-27T03:38:30+00:00",
+      "posted": "2026-11-29T20:14:31+00:00",
+      "ig_media_id": "17878763241637923",
+      "permalink": "https://www.instagram.com/reel/DgVqUnDxh8T/"
     },
     {
       "id": "20261127-103828-dua",
@@ -5878,6 +5881,18 @@
       "reason": null,
       "posted": "2026-11-29T17:06:48+00:00",
       "late_min": 6
+    },
+    "2026-11-29 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261127-025019-quiz",
+      "title": "Guess the surah · medium · Nuh, Al-Kahf, Ar-Rahman, Al-Waqi'ah, Maryam",
+      "tries": 1,
+      "started": "2026-11-29T20:11:45+00:00",
+      "at": "2026-11-29T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-11-29T20:14:31+00:00",
+      "late_min": 14
     }
   },
   "last_auto": "2026-11-29"
