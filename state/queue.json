@@ -5376,6 +5376,185 @@
       "review": "Claude routine: Arabic clean, 4 answer boxes, timer and green answer frame correct",
       "created": "2026-11-28T02:49:37+00:00",
       "reviewed": "2026-11-28T03:39:09+00:00"
+    },
+    {
+      "id": "20261129-024906-ayah",
+      "kind": "ayah",
+      "caption": "And [mention] the man of the fish [i.e., Jonah], when he went off in anger and thought that We would not decree [anything] upon him.\n\nSurah Al-Anbya (The Prophets) · 21:87-90\nRecited by Yasser Al-Dosari\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #alanbya #aldosari",
+      "duration": 79.2,
+      "passage": [
+        21,
+        87
+      ],
+      "ref": "21:87-90",
+      "whole_surah": false,
+      "surah": "Al-Anbya",
+      "reciter": "Yasser Al-Dosari",
+      "title": "Surah Al-Anbya 21:87-90 · Yasser Al-Dosari",
+      "background": "forest sunlight",
+      "cover": true,
+      "size_mb": 67.8,
+      "mean_volume_db": -14.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-11-29T02:49:30+00:00"
+    },
+    {
+      "id": "20261129-025256-ayah",
+      "kind": "ayah",
+      "caption": "And We had certainly given Luqmān wisdom [and said], Be grateful to Allāh.\n\nSurah Luqman (Luqman) · 31:12-14\nRecited by Mishary Alafasy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #luqman #alafasy",
+      "duration": 67.2,
+      "passage": [
+        31,
+        12
+      ],
+      "ref": "31:12-14",
+      "whole_surah": false,
+      "surah": "Luqman",
+      "reciter": "Mishary Alafasy",
+      "title": "Surah Luqman 31:12-14 · Mishary Alafasy",
+      "background": "snow mountains",
+      "cover": true,
+      "size_mb": 53.6,
+      "mean_volume_db": -24.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-11-29T02:53:15+00:00"
+    },
+    {
+      "id": "20261129-025345-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nO Allah, You are my Lord, none has the right to be worshipped except You, You created me and I am Your servant and I abide to Your covenant and promise as best I can, I take refuge in You from the evil of which I have committed. I acknowledge Your favour upon me and I acknowledge my sin, so forgive me, for verily none can forgive sin except You.\n\nSahih al-Bukhari\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 29.8,
+      "category": "morning",
+      "dua_id": 79,
+      "source": "Sahih al-Bukhari",
+      "title": "Morning adhkar · O Allah, You are my Lord, none has the right…",
+      "cover": true,
+      "size_mb": 1.9,
+      "mean_volume_db": -22.0,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-11-29T02:53:52+00:00"
+    },
+    {
+      "id": "20261129-025410-asma",
+      "kind": "asma",
+      "caption": "الْمُهَيْمِنُ · Al Muhaymin\nThe Guardian\n\nName 7 of 99. Follow so you don't miss the next one 🤍\n\n\"He is Allāh, other than whom there is no deity, the Sovereign, the Pure, the Perfection, the Grantor of Security, the Overseer, the Exalted in Might, the Compeller, the Superior. Exalted is Allāh above whatever they associate with Him.\" (Al-Hashr 59:23)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 26.1,
+      "number": 7,
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Name 7 of 99 · Al Muhaymin · The Guardian",
+      "cover": true,
+      "size_mb": 1.8,
+      "mean_volume_db": -16.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-11-29T02:54:17+00:00"
+    },
+    {
+      "id": "20261129-025504-tasbih",
+      "kind": "tasbih",
+      "caption": "33 Allahu Akbar after your salah. One minute with your Lord 🤍\n\n33× Allahu Akbar. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#allahuakbar #dhikr #tasbih #aftersalah #islam",
+      "duration": 60.0,
+      "set": "allahuakbar",
+      "title": "33× Allahu Akbar",
+      "cover": true,
+      "size_mb": 4.9,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-11-29T02:55:14+00:00"
+    },
+    {
+      "id": "20261129-025618-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: easy.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Az-Zalzalah · 2) Al-Qari'ah · 3) Al-Fatihah · 4) Al-Ghashiyah · 5) At-Tariq\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 92.5,
+      "level": "easy",
+      "questions": [
+        [
+          99,
+          3,
+          4
+        ],
+        [
+          101,
+          10,
+          11
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          88,
+          7,
+          8
+        ],
+        [
+          86,
+          8,
+          9
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · easy · Az-Zalzalah, Al-Qari'ah, Al-Fatihah, Al-Ghashiyah, At-Tariq",
+      "cover": true,
+      "size_mb": 3.1,
+      "mean_volume_db": -22.8,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-11-29T02:56:31+00:00"
     }
   ],
   "slots": {
@@ -5650,5 +5829,5 @@
       "late_min": 12
     }
   },
-  "last_auto": "2026-11-28"
+  "last_auto": "2026-11-29"
 }
