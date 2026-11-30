@@ -2884,10 +2884,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: Arabic renders cleanly, text inside arch, all checks true",
       "created": "2026-11-27T10:38:35+00:00",
-      "reviewed": "2026-11-27T12:38:35+00:00"
+      "reviewed": "2026-11-27T12:38:35+00:00",
+      "posted": "2026-11-30T06:00:45+00:00",
+      "ig_media_id": "18094436027244579",
+      "permalink": "https://www.instagram.com/reel/DgWtca7PCaP/"
     },
     {
       "id": "20261127-111957-story",
@@ -6062,6 +6065,18 @@
       "reason": null,
       "posted": "2026-11-29T23:13:47+00:00",
       "late_min": 13
+    },
+    "2026-11-30 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261127-103828-dua",
+      "title": "Morning adhkar · We have reached the morning and at this very…",
+      "tries": 1,
+      "started": "2026-11-30T05:58:18+00:00",
+      "at": "2026-11-30T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-11-30T06:00:45+00:00",
+      "late_min": 60
     }
   },
   "last_auto": "2026-11-30"
