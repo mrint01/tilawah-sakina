@@ -2989,10 +2989,13 @@
       },
       "cover": true,
       "reciter": "Mishary Alafasy",
-      "status": "approved",
+      "status": "posted",
       "review": "approved by the owner in chat",
       "created": "2026-11-27T11:27:16+00:00",
-      "reviewed": "2026-11-27T12:09:34+00:00"
+      "reviewed": "2026-11-27T12:09:34+00:00",
+      "posted": "2026-11-30T14:57:22+00:00",
+      "ig_media_id": "18147572356724594",
+      "permalink": "https://www.instagram.com/reel/DgXqyVfMmVY/"
     },
     {
       "id": "20261127-113946-story",
@@ -6092,6 +6095,18 @@
       "reason": null,
       "posted": "2026-11-30T11:42:23+00:00",
       "late_min": 42
+    },
+    "2026-11-30 15:00": {
+      "kind": "story",
+      "status": "posted",
+      "id": "20261127-112643-story",
+      "title": "Stories of the Prophets 1/25 · Adam · Part 2 of 2 · The garden",
+      "tries": 1,
+      "started": "2026-11-30T14:51:45+00:00",
+      "at": "2026-11-30T15:00:00+01:00",
+      "reason": null,
+      "posted": "2026-11-30T14:57:22+00:00",
+      "late_min": 57
     }
   },
   "last_auto": "2026-11-30"
