@@ -5399,10 +5399,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: Arabic clean, 4 answer boxes, timer and green answer frame correct",
       "created": "2026-11-28T02:49:37+00:00",
-      "reviewed": "2026-11-28T03:39:09+00:00"
+      "reviewed": "2026-11-28T03:39:09+00:00",
+      "posted": "2026-11-30T20:14:34+00:00",
+      "ig_media_id": "17888508282625468",
+      "permalink": "https://www.instagram.com/reel/DgYPIqyIyM6/"
     },
     {
       "id": "20261129-024906-ayah",
@@ -6122,6 +6125,18 @@
       "reason": null,
       "posted": "2026-11-30T17:07:26+00:00",
       "late_min": 7
+    },
+    "2026-11-30 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261128-024928-quiz",
+      "title": "Guess the surah · easy · Ash-Sharh, At-Tin, Al-Bayyinah, At-Tariq, Al-Layl",
+      "tries": 1,
+      "started": "2026-11-30T20:11:48+00:00",
+      "at": "2026-11-30T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-11-30T20:14:34+00:00",
+      "late_min": 14
     }
   },
   "last_auto": "2026-11-30"
