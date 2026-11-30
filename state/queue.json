@@ -5433,10 +5433,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: rendering clean, checks pass, layout and Arabic correct",
       "created": "2026-11-29T02:49:30+00:00",
-      "reviewed": "2026-11-29T12:39:34+00:00"
+      "reviewed": "2026-11-29T12:39:34+00:00",
+      "posted": "2026-11-30T23:13:27+00:00",
+      "ig_media_id": "18109492448340819",
+      "permalink": "https://www.instagram.com/reel/DgYjmsGNXJ1/"
     },
     {
       "id": "20261129-025256-ayah",
@@ -6137,6 +6140,18 @@
       "reason": null,
       "posted": "2026-11-30T20:14:34+00:00",
       "late_min": 14
+    },
+    "2026-12-01 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261129-024906-ayah",
+      "title": "Surah Al-Anbya 21:87-90 · Yasser Al-Dosari",
+      "tries": 1,
+      "started": "2026-11-30T23:09:09+00:00",
+      "at": "2026-12-01T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-11-30T23:13:27+00:00",
+      "late_min": 13
     }
   },
   "last_auto": "2026-11-30"
