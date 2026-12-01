@@ -5748,6 +5748,155 @@
       "review": "Claude routine: answers and timer render correctly",
       "created": "2026-11-30T02:51:51+00:00",
       "reviewed": "2026-11-30T03:38:32+00:00"
+    },
+    {
+      "id": "20261201-025723-ayah",
+      "kind": "ayah",
+      "caption": "Allāh - there is no deity except Him, the Ever-Living, the Self-Sustaining.\n\nSurah Al-Baqarah (The Cow) · 2:255-256\nRecited by Maher Al-Muaiqly\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #albaqarah #almuaiqly",
+      "duration": 64.9,
+      "passage": [
+        2,
+        255
+      ],
+      "ref": "2:255-256",
+      "whole_surah": false,
+      "surah": "Al-Baqarah",
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Surah Al-Baqarah 2:255-256 · Maher Al-Muaiqly",
+      "background": "rain leaves",
+      "cover": true,
+      "size_mb": 32.1,
+      "mean_volume_db": -19.0,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-01T02:57:36+00:00"
+    },
+    {
+      "id": "20261201-025802-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nO Allah, grant my body health, O Allah, grant my hearing health, O Allah, grant my sight health. None has the right to be worshipped except You. O Allah, I take refuge with You from disbelief and poverty, and I take refuge with You from the punishment of the grave. None has the right to be worshipped except You.\n\nSay it 3 times.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 34.8,
+      "category": "morning",
+      "dua_id": 82,
+      "source": "Hisn al-Muslim",
+      "title": "Morning adhkar · O Allah, grant my body health, O Allah, grant…",
+      "cover": true,
+      "size_mb": 2.3,
+      "mean_volume_db": -20.1,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-01T02:58:07+00:00"
+    },
+    {
+      "id": "20261201-025821-asma",
+      "kind": "asma",
+      "caption": "الْجَبَّارُ · Al Jabbaar\nThe Compeller\n\nName 9 of 99. Follow so you don't miss the next one 🤍\n\n\"He is Allāh, other than whom there is no deity, the Sovereign, the Pure, the Perfection, the Grantor of Security, the Overseer, the Exalted in Might, the Compeller, the Superior. Exalted is Allāh above whatever they associate with Him.\" (Al-Hashr 59:23)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 26.4,
+      "number": 9,
+      "reciter": "Mishary Alafasy",
+      "title": "Name 9 of 99 · Al Jabbaar · The Compeller",
+      "cover": true,
+      "size_mb": 1.8,
+      "mean_volume_db": -18.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-01T02:58:27+00:00"
+    },
+    {
+      "id": "20261201-025902-tasbih",
+      "kind": "tasbih",
+      "caption": "Say it 100 times and your sins are wiped away, even if they are like the foam of the sea (Bukhari). Repeat this 3 times 🤍\n\n33× SubhanAllahi wa bihamdihi. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#dhikr #subhanallah #tasbih #islam #sunnah",
+      "duration": 60.0,
+      "set": "wabihamdihi",
+      "title": "33× SubhanAllahi wa bihamdihi",
+      "cover": true,
+      "size_mb": 5.0,
+      "mean_volume_db": -40.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-01T02:59:09+00:00"
+    },
+    {
+      "id": "20261201-030023-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: hard.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Al-A'la · 2) At-Takwir · 3) Al-Mursalat · 4) As-Saffat · 5) Al-Hijr\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 102.7,
+      "level": "hard",
+      "questions": [
+        [
+          87,
+          2,
+          4
+        ],
+        [
+          81,
+          11,
+          13
+        ],
+        [
+          77,
+          40,
+          41
+        ],
+        [
+          37,
+          129,
+          130
+        ],
+        [
+          15,
+          77,
+          78
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · hard · Al-A'la, At-Takwir, Al-Mursalat, As-Saffat, Al-Hijr",
+      "cover": true,
+      "size_mb": 3.5,
+      "mean_volume_db": -21.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-01T03:00:32+00:00"
     }
   ],
   "slots": {
@@ -6154,5 +6303,5 @@
       "late_min": 13
     }
   },
-  "last_auto": "2026-11-30"
+  "last_auto": "2026-12-01"
 }
