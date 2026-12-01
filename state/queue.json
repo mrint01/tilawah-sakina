@@ -5599,10 +5599,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: rendering clean, checks pass, layout and Arabic correct",
       "created": "2026-11-29T02:56:31+00:00",
-      "reviewed": "2026-11-29T12:39:34+00:00"
+      "reviewed": "2026-11-29T12:39:34+00:00",
+      "posted": "2026-12-01T20:14:41+00:00",
+      "ig_media_id": "17950881672357558",
+      "permalink": "https://www.instagram.com/reel/Dgaz8cGuH5z/"
     },
     {
       "id": "20261130-024818-ayah",
@@ -6351,6 +6354,18 @@
       "reason": null,
       "posted": "2026-12-01T17:07:04+00:00",
       "late_min": 7
+    },
+    "2026-12-01 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261129-025618-quiz",
+      "title": "Guess the surah · easy · Az-Zalzalah, Al-Qari'ah, Al-Fatihah, Al-Ghashiyah, At-Tariq",
+      "tries": 1,
+      "started": "2026-12-01T20:11:48+00:00",
+      "at": "2026-12-01T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-01T20:14:41+00:00",
+      "late_min": 14
     }
   },
   "last_auto": "2026-12-01"
