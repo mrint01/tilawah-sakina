@@ -5519,10 +5519,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: rendering clean, checks pass, layout and Arabic correct",
       "created": "2026-11-29T02:54:17+00:00",
-      "reviewed": "2026-11-29T12:39:34+00:00"
+      "reviewed": "2026-11-29T12:39:34+00:00",
+      "posted": "2026-12-01T11:42:07+00:00",
+      "ig_media_id": "18362955874219989",
+      "permalink": "https://www.instagram.com/reel/DgZ5UjxRs35/"
     },
     {
       "id": "20261129-025504-tasbih",
@@ -6321,6 +6324,18 @@
       "reason": null,
       "posted": "2026-12-01T06:00:48+00:00",
       "late_min": 60
+    },
+    "2026-12-01 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261129-025410-asma",
+      "title": "Name 7 of 99 · Al Muhaymin · The Guardian",
+      "tries": 1,
+      "started": "2026-12-01T11:40:08+00:00",
+      "at": "2026-12-01T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-01T11:42:07+00:00",
+      "late_min": 42
     }
   },
   "last_auto": "2026-12-01"
