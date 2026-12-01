@@ -5775,9 +5775,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-01T02:57:36+00:00"
+      "status": "approved",
+      "review": "Claude routine: Arabic and English clean, nature background only",
+      "created": "2026-12-01T02:57:36+00:00",
+      "reviewed": "2026-12-01T03:38:21+00:00"
     },
     {
       "id": "20261201-025802-dua",
@@ -5799,9 +5800,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-01T02:58:07+00:00"
+      "status": "approved",
+      "review": "Claude routine: text inside arch, Arabic renders correctly",
+      "created": "2026-12-01T02:58:07+00:00",
+      "reviewed": "2026-12-01T03:38:21+00:00"
     },
     {
       "id": "20261201-025821-asma",
@@ -5822,9 +5824,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-01T02:58:27+00:00"
+      "status": "approved",
+      "review": "Claude routine: dark green design, 9/99 dots correct",
+      "created": "2026-12-01T02:58:27+00:00",
+      "reviewed": "2026-12-01T03:38:21+00:00"
     },
     {
       "id": "20261201-025902-tasbih",
@@ -5844,9 +5847,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-01T02:59:09+00:00"
+      "status": "approved",
+      "review": "Claude routine: countdown decreases, Kaaba scene clean",
+      "created": "2026-12-01T02:59:09+00:00",
+      "reviewed": "2026-12-01T03:38:21+00:00"
     },
     {
       "id": "20261201-030023-quiz",
@@ -5894,9 +5898,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-01T03:00:32+00:00"
+      "status": "approved",
+      "review": "Claude routine: layout, answers and timer correct",
+      "created": "2026-12-01T03:00:32+00:00",
+      "reviewed": "2026-12-01T03:38:21+00:00"
     }
   ],
   "slots": {
