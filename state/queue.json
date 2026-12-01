@@ -5492,10 +5492,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: rendering clean, checks pass, layout and Arabic correct",
       "created": "2026-11-29T02:53:52+00:00",
-      "reviewed": "2026-11-29T12:39:34+00:00"
+      "reviewed": "2026-11-29T12:39:34+00:00",
+      "posted": "2026-12-01T06:00:48+00:00",
+      "ig_media_id": "18115625432615129",
+      "permalink": "https://www.instagram.com/reel/DgZSRXvsTlN/"
     },
     {
       "id": "20261129-025410-asma",
@@ -6306,6 +6309,18 @@
       "reason": null,
       "posted": "2026-11-30T23:13:27+00:00",
       "late_min": 13
+    },
+    "2026-12-01 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261129-025345-dua",
+      "title": "Morning adhkar · O Allah, You are my Lord, none has the right…",
+      "tries": 1,
+      "started": "2026-12-01T05:58:22+00:00",
+      "at": "2026-12-01T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-01T06:00:48+00:00",
+      "late_min": 60
     }
   },
   "last_auto": "2026-12-01"
