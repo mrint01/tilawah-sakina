@@ -5815,10 +5815,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: text inside arch, Arabic renders correctly",
       "created": "2026-12-01T02:58:07+00:00",
-      "reviewed": "2026-12-01T03:38:21+00:00"
+      "reviewed": "2026-12-01T03:38:21+00:00",
+      "posted": "2026-12-02T06:00:22+00:00",
+      "ig_media_id": "17997232464117658",
+      "permalink": "https://www.instagram.com/reel/Dgb2_5-q1eN/"
     },
     {
       "id": "20261201-025821-asma",
@@ -6535,6 +6538,18 @@
       "reason": null,
       "posted": "2026-12-01T23:12:21+00:00",
       "late_min": 12
+    },
+    "2026-12-02 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261201-025802-dua",
+      "title": "Morning adhkar · O Allah, grant my body health, O Allah, grant…",
+      "tries": 1,
+      "started": "2026-12-02T05:58:15+00:00",
+      "at": "2026-12-02T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-02T06:00:22+00:00",
+      "late_min": 60
     }
   },
   "last_auto": "2026-12-02"
