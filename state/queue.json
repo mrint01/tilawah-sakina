@@ -5768,10 +5768,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: answers and timer render correctly",
       "created": "2026-11-30T02:51:51+00:00",
-      "reviewed": "2026-11-30T03:38:32+00:00"
+      "reviewed": "2026-11-30T03:38:32+00:00",
+      "posted": "2026-12-02T20:15:59+00:00",
+      "ig_media_id": "18030385433704912",
+      "permalink": "https://www.instagram.com/reel/DgdY5LksTKC/"
     },
     {
       "id": "20261201-025723-ayah",
@@ -6595,6 +6598,18 @@
       "reason": null,
       "posted": "2026-12-02T17:07:09+00:00",
       "late_min": 7
+    },
+    "2026-12-02 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261130-025139-quiz",
+      "title": "Guess the surah · easy · Az-Zalzalah, Al-Falaq, Al-Ma'un, Al-Ikhlas, Al-Bayyinah",
+      "tries": 1,
+      "started": "2026-12-02T20:11:56+00:00",
+      "at": "2026-12-02T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-02T20:15:59+00:00",
+      "late_min": 15
     }
   },
   "last_auto": "2026-12-02"
