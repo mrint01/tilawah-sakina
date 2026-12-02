@@ -3223,10 +3223,13 @@
       },
       "cover": true,
       "reciter": "Mishary Alafasy",
-      "status": "approved",
+      "status": "posted",
       "review": "approved by the owner (same Idris, subtitle fix)",
       "created": "2026-11-27T13:02:42+00:00",
-      "reviewed": "2026-11-27T13:06:42+00:00"
+      "reviewed": "2026-11-27T13:06:42+00:00",
+      "posted": "2026-12-02T14:55:42+00:00",
+      "ig_media_id": "18079700054739700",
+      "permalink": "https://www.instagram.com/reel/Dgc0NZlBKUo/"
     },
     {
       "id": "20261127-130407-story",
@@ -6565,6 +6568,18 @@
       "reason": null,
       "posted": "2026-12-02T11:42:47+00:00",
       "late_min": 42
+    },
+    "2026-12-02 15:00": {
+      "kind": "story",
+      "status": "posted",
+      "id": "20261127-130221-story",
+      "title": "Stories of the Prophets 2/25 · Idris · Raised to a high place",
+      "tries": 1,
+      "started": "2026-12-02T14:51:51+00:00",
+      "at": "2026-12-02T15:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-02T14:55:42+00:00",
+      "late_min": 55
     }
   },
   "last_auto": "2026-12-02"
