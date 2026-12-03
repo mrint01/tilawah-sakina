@@ -5667,10 +5667,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: text inside arch, Arabic clean",
       "created": "2026-11-30T02:49:20+00:00",
-      "reviewed": "2026-11-30T03:38:31+00:00"
+      "reviewed": "2026-11-30T03:38:31+00:00",
+      "posted": "2026-12-03T06:00:40+00:00",
+      "ig_media_id": "18141101812731348",
+      "permalink": "https://www.instagram.com/reel/Dgeb0iaq1j9/"
     },
     {
       "id": "20261130-024938-asma",
@@ -6810,6 +6813,18 @@
       "reason": null,
       "posted": "2026-12-02T23:12:10+00:00",
       "late_min": 12
+    },
+    "2026-12-03 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261130-024913-dua",
+      "title": "Dua after salah · None has the right to be worshipped except…",
+      "tries": 1,
+      "started": "2026-12-03T05:58:18+00:00",
+      "at": "2026-12-03T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-03T06:00:40+00:00",
+      "late_min": 60
     }
   },
   "last_auto": "2026-12-03"
