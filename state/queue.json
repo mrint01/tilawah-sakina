@@ -5860,10 +5860,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: dark green design, 9/99 dots correct",
       "created": "2026-12-01T02:58:27+00:00",
-      "reviewed": "2026-12-01T03:38:21+00:00"
+      "reviewed": "2026-12-01T03:38:21+00:00",
+      "posted": "2026-12-03T11:42:04+00:00",
+      "ig_media_id": "18159897574517256",
+      "permalink": "https://www.instagram.com/reel/DgfC6pZMAaK/"
     },
     {
       "id": "20261201-025902-tasbih",
@@ -6825,6 +6828,18 @@
       "reason": null,
       "posted": "2026-12-03T06:00:40+00:00",
       "late_min": 60
+    },
+    "2026-12-03 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261201-025821-asma",
+      "title": "Name 9 of 99 · Al Jabbaar · The Compeller",
+      "tries": 1,
+      "started": "2026-12-03T11:40:06+00:00",
+      "at": "2026-12-03T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-03T11:42:04+00:00",
+      "late_min": 42
     }
   },
   "last_auto": "2026-12-03"
