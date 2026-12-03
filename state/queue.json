@@ -5886,10 +5886,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: countdown decreases, Kaaba scene clean",
       "created": "2026-12-01T02:59:09+00:00",
-      "reviewed": "2026-12-01T03:38:21+00:00"
+      "reviewed": "2026-12-01T03:38:21+00:00",
+      "posted": "2026-12-03T17:29:04+00:00",
+      "ig_media_id": "17967394002213437",
+      "permalink": "https://www.instagram.com/reel/DgfqlH_ypnD/"
     },
     {
       "id": "20261201-030023-quiz",
@@ -6840,6 +6843,18 @@
       "reason": null,
       "posted": "2026-12-03T11:42:04+00:00",
       "late_min": 42
+    },
+    "2026-12-03 18:00": {
+      "kind": "tasbih",
+      "status": "posted",
+      "id": "20261201-025902-tasbih",
+      "title": "33× SubhanAllahi wa bihamdihi",
+      "tries": 1,
+      "started": "2026-12-03T17:04:35+00:00",
+      "at": "2026-12-03T18:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-03T17:29:04+00:00",
+      "late_min": 29
     }
   },
   "last_auto": "2026-12-03"
