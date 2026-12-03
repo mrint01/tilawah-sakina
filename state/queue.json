@@ -6089,6 +6089,185 @@
       "review": "Claude routine: all frames clean, answer box green on answer frame, Arabic fine",
       "created": "2026-12-02T02:52:23+00:00",
       "reviewed": "2026-12-02T03:38:42+00:00"
+    },
+    {
+      "id": "20261202-235943-ayah",
+      "kind": "ayah",
+      "caption": "Certainly will the believers have succeeded.\n\nSurah Al-Mu'minun (The Believers) · 23:1-8\nRecited by Mishary Alafasy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #almuminun #alafasy",
+      "duration": 72.3,
+      "passage": [
+        23,
+        1
+      ],
+      "ref": "23:1-8",
+      "whole_surah": false,
+      "surah": "Al-Mu'minun",
+      "reciter": "Mishary Alafasy",
+      "title": "Surah Al-Mu'minun 23:1-8 · Mishary Alafasy",
+      "background": "rain leaves",
+      "cover": true,
+      "size_mb": 29.1,
+      "mean_volume_db": -24.1,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-02T23:59:56+00:00"
+    },
+    {
+      "id": "20261203-000210-ayah",
+      "kind": "ayah",
+      "caption": "Does man not consider that We created him from a [mere] sperm-drop - then at once he is a clear adversary?.\n\nSurah Ya-Sin (Ya Sin) · 36:77-82\nRecited by Yasser Al-Dosari\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #yasin #aldosari",
+      "duration": 85.9,
+      "passage": [
+        36,
+        77
+      ],
+      "ref": "36:77-82",
+      "whole_surah": false,
+      "surah": "Ya-Sin",
+      "reciter": "Yasser Al-Dosari",
+      "title": "Surah Ya-Sin 36:77-82 · Yasser Al-Dosari",
+      "background": "sunset sky",
+      "cover": true,
+      "size_mb": 29.5,
+      "mean_volume_db": -13.0,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-03T00:02:22+00:00"
+    },
+    {
+      "id": "20261203-000238-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nO Allah, what blessing I or any of Your creation have risen upon, is from You alone, without partner, so for You is all praise and unto You all thanks.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 26.0,
+      "category": "morning",
+      "dua_id": 81,
+      "source": "Hisn al-Muslim",
+      "title": "Morning adhkar · O Allah, what blessing I or any of Your…",
+      "cover": true,
+      "size_mb": 1.7,
+      "mean_volume_db": -22.7,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-03T00:02:44+00:00"
+    },
+    {
+      "id": "20261203-000255-asma",
+      "kind": "asma",
+      "caption": "الْخَالِقُ · Al Khaaliq\nThe Creator\n\nName 11 of 99. Follow so you don't miss the next one 🤍\n\n\"He is Allāh, the Creator, the Producer, the Fashioner; to Him belong the best names. Whatever is in the heavens and earth is exalting Him. And He is the Exalted in Might, the Wise.\" (Al-Hashr 59:24)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 26.4,
+      "number": 11,
+      "reciter": "Mishary Alafasy",
+      "title": "Name 11 of 99 · Al Khaaliq · The Creator",
+      "cover": true,
+      "size_mb": 1.8,
+      "mean_volume_db": -20.1,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-03T00:03:01+00:00"
+    },
+    {
+      "id": "20261203-000330-tasbih",
+      "kind": "tasbih",
+      "caption": "33 SubhanAllah after every salah. Count down with the beads 🤍\n\n33× SubhanAllah. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#tasbih #dhikr #subhanallah #aftersalah #islam",
+      "duration": 60.0,
+      "set": "subhanallah",
+      "title": "33× SubhanAllah",
+      "cover": true,
+      "size_mb": 4.8,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-03T00:03:37+00:00"
+    },
+    {
+      "id": "20261203-000712-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: medium.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Ar-Rahman · 2) Al-Waqi'ah · 3) Al-Muzzammil · 4) Nuh · 5) Al-Insan\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 109.7,
+      "level": "medium",
+      "questions": [
+        [
+          55,
+          22,
+          23
+        ],
+        [
+          56,
+          22,
+          23
+        ],
+        [
+          73,
+          16,
+          17
+        ],
+        [
+          71,
+          5,
+          6
+        ],
+        [
+          76,
+          17,
+          18
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · medium · Ar-Rahman, Al-Waqi'ah, Al-Muzzammil, Nuh, Al-Insan",
+      "cover": true,
+      "size_mb": 3.8,
+      "mean_volume_db": -22.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-03T00:07:22+00:00"
     }
   ],
   "slots": {
@@ -6627,5 +6806,5 @@
       "late_min": 12
     }
   },
-  "last_auto": "2026-12-02"
+  "last_auto": "2026-12-03"
 }
