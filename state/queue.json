@@ -5808,10 +5808,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: Arabic and English clean, nature background only",
       "created": "2026-12-01T02:57:36+00:00",
-      "reviewed": "2026-12-01T03:38:21+00:00"
+      "reviewed": "2026-12-01T03:38:21+00:00",
+      "posted": "2026-12-03T23:12:20+00:00",
+      "ig_media_id": "17914237455595159",
+      "permalink": "https://www.instagram.com/reel/DggR3iNBvy-/"
     },
     {
       "id": "20261201-025802-dua",
@@ -6870,6 +6873,18 @@
       "reason": null,
       "posted": "2026-12-03T20:15:31+00:00",
       "late_min": 15
+    },
+    "2026-12-04 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261201-025723-ayah",
+      "title": "Surah Al-Baqarah 2:255-256 · Maher Al-Muaiqly",
+      "tries": 1,
+      "started": "2026-12-03T23:09:09+00:00",
+      "at": "2026-12-04T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-03T23:12:20+00:00",
+      "late_min": 12
     }
   },
   "last_auto": "2026-12-03"
