@@ -5940,10 +5940,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: layout, answers and timer correct",
       "created": "2026-12-01T03:00:32+00:00",
-      "reviewed": "2026-12-01T03:38:21+00:00"
+      "reviewed": "2026-12-01T03:38:21+00:00",
+      "posted": "2026-12-03T20:15:31+00:00",
+      "ig_media_id": "17962794795271274",
+      "permalink": "https://www.instagram.com/reel/Dgf9oAyAWUe/"
     },
     {
       "id": "20261202-024738-ayah",
@@ -6855,6 +6858,18 @@
       "reason": null,
       "posted": "2026-12-03T17:29:04+00:00",
       "late_min": 29
+    },
+    "2026-12-03 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261201-030023-quiz",
+      "title": "Guess the surah · hard · Al-A'la, At-Takwir, Al-Mursalat, As-Saffat, Al-Hijr",
+      "tries": 1,
+      "started": "2026-12-03T20:11:47+00:00",
+      "at": "2026-12-03T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-03T20:15:31+00:00",
+      "late_min": 15
     }
   },
   "last_auto": "2026-12-03"
