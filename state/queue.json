@@ -6316,9 +6316,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-04T03:23:14+00:00"
+      "status": "approved",
+      "review": "Claude routine: all checks true, preview frames render cleanly",
+      "created": "2026-12-04T03:23:14+00:00",
+      "reviewed": "2026-12-04T03:38:34+00:00"
     },
     {
       "id": "20261204-032339-dua",
@@ -6340,9 +6341,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-04T03:23:47+00:00"
+      "status": "approved",
+      "review": "Claude routine: all checks true, preview frames render cleanly",
+      "created": "2026-12-04T03:23:47+00:00",
+      "reviewed": "2026-12-04T03:38:34+00:00"
     },
     {
       "id": "20261204-032406-asma",
@@ -6363,9 +6365,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-04T03:24:13+00:00"
+      "status": "approved",
+      "review": "Claude routine: all checks true, preview frames render cleanly",
+      "created": "2026-12-04T03:24:13+00:00",
+      "reviewed": "2026-12-04T03:38:34+00:00"
     },
     {
       "id": "20261204-032459-tasbih",
@@ -6385,9 +6388,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-04T03:25:12+00:00"
+      "status": "approved",
+      "review": "Claude routine: all checks true, preview frames render cleanly",
+      "created": "2026-12-04T03:25:12+00:00",
+      "reviewed": "2026-12-04T03:38:34+00:00"
     },
     {
       "id": "20261204-032624-quiz",
@@ -6435,9 +6439,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-04T03:26:37+00:00"
+      "status": "approved",
+      "review": "Claude routine: all checks true, preview frames render cleanly",
+      "created": "2026-12-04T03:26:37+00:00",
+      "reviewed": "2026-12-04T03:38:34+00:00"
     }
   ],
   "slots": {
