@@ -1,0 +1,38 @@
+name: Post at an exact time
+
+# Vercel crons start at a random minute inside their hour (on our plan), so a slot would go out up to 59 min late.
+# The panel's cron (panel/api/tick.js, job=post_at) starts this during the hour before a slot: it waits here
+# (no queue lock held) until the slot time, Tunisia, then starts post.yml in "due" mode, which posts the slot
+# once. Used for the 15:00 story slot (Mon, Wed, Sat); the later 15:xx cron stays as a retry.
+on:
+  workflow_dispatch:
+    inputs:
+      at:
+        description: "Slot time, Tunisia (HH:MM)"
+        default: "15:00"
+
+permissions:
+  actions: write
+
+concurrency:
+  group: post-at-${{ inputs.at }}
+  cancel-in-progress: false
+
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    env:
+      GH_TOKEN: ${{ github.token }}
+      AT: ${{ inputs.at }}
+    steps:
+      - name: Wait until the slot time
+        run: |
+          [[ "$AT" =~ ^[0-2][0-9]:[0-5][0-9]$ ]] || { echo "bad time $AT"; exit 1; }
+          now=$(date -u +%s)
+          target=$(date -u -d "$(TZ=Africa/Tunis date +%F) $AT +0100" +%s)
+          wait=$(( target - now ))
+          if [ $wait -gt 4500 ]; then echo "More than 75 min before $AT: not waiting that long"; exit 1; fi
+          if [ $wait -gt 0 ]; then echo "Waiting $wait s until $AT Tunisia"; sleep $wait; else echo "$AT already passed: starting now"; fi
+      - name: Start the posting run
+        run: gh workflow run post.yml -R "$GITHUB_REPOSITORY" -f kind=due -f id= -f dry_run=false

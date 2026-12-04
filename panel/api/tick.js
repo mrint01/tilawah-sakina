@@ -14,6 +14,11 @@ export default async function handler(req, res) {
   try {
     if (job === 'post') {
       await gh(`/repos/${REPO}/actions/workflows/post.yml/dispatches`, { method: 'POST', body: { ref: 'main', inputs: { kind: 'due', id: '', dry_run: 'false' } } });
+    } else if (job === 'post_at') {
+      // started in the hour before a slot: post-at.yml waits until that time, then starts post.yml (due)
+      const at = new URL(req.url, 'http://x').searchParams.get('at') || '';
+      if (!/^\d{2}:\d{2}$/.test(at)) return send(res, 400, { error: 'bad time' });
+      await gh(`/repos/${REPO}/actions/workflows/post-at.yml/dispatches`, { method: 'POST', body: { ref: 'main', inputs: { at } } });
     } else if (job === 'friday') {
       // Surah Al-Kahf: started before 14:00 it waits and posts on time; later starts are retries that post
       // only what this Friday still misses (friday.yml "due" mode)
