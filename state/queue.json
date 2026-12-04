@@ -6002,10 +6002,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: Arabic and arch layout clean, text inside arch",
       "created": "2026-12-02T02:48:24+00:00",
-      "reviewed": "2026-12-02T03:38:42+00:00"
+      "reviewed": "2026-12-02T03:38:42+00:00",
+      "posted": "2026-12-04T05:53:48+00:00",
+      "ig_media_id": "18115811375211402",
+      "permalink": "https://www.instagram.com/reel/Dgg_2qmTOOx/"
     },
     {
       "id": "20261202-024843-asma",
@@ -7188,6 +7191,18 @@
       "reason": null,
       "posted": "2026-12-03T23:12:20+00:00",
       "late_min": 12
+    },
+    "2026-12-04 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261202-024818-dua",
+      "title": "Morning adhkar · O Allah, I ask You for knowledge which is…",
+      "tries": 1,
+      "started": "2026-12-04T05:51:33+00:00",
+      "at": "2026-12-04T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-04T05:53:48+00:00",
+      "late_min": 53
     }
   },
   "last_auto": "2026-12-04"
