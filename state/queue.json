@@ -6143,10 +6143,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all checks true, preview renders cleanly (Arabic, layout, kind-specific elements OK)",
       "created": "2026-12-02T23:59:56+00:00",
-      "reviewed": "2026-12-03T03:38:57+00:00"
+      "reviewed": "2026-12-03T03:38:57+00:00",
+      "posted": "2026-12-04T23:11:58+00:00",
+      "ig_media_id": "17958557259035701",
+      "permalink": "https://www.instagram.com/reel/Dgi2n2qq6wk/"
     },
     {
       "id": "20261203-000210-ayah",
@@ -7252,6 +7255,18 @@
       "reason": null,
       "posted": "2026-12-04T20:14:35+00:00",
       "late_min": 14
+    },
+    "2026-12-05 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261202-235943-ayah",
+      "title": "Surah Al-Mu'minun 23:1-8 · Mishary Alafasy",
+      "tries": 1,
+      "started": "2026-12-04T23:09:01+00:00",
+      "at": "2026-12-05T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-04T23:11:58+00:00",
+      "late_min": 11
     }
   },
   "last_auto": "2026-12-04"
