@@ -3,7 +3,7 @@ import { REPO, gh, send } from './_lib.js';
 /**
  * Vercel cron (vercel.json): a second trigger next to GitHub's own schedule, which sometimes skips runs for hours.
  * job=post starts post.yml in "due" mode (posts the current slot only if it is not posted yet, so a double start is
- * harmless); job=generate starts the daily reel making (it makes nothing when every type is already stocked).
+ * harmless); job=friday starts the Friday Al-Kahf posting (same idea); job=generate starts the daily reel making (it makes nothing when every type is already stocked).
  */
 export default async function handler(req, res) {
   const secret = process.env.CRON_SECRET;
@@ -14,6 +14,10 @@ export default async function handler(req, res) {
   try {
     if (job === 'post') {
       await gh(`/repos/${REPO}/actions/workflows/post.yml/dispatches`, { method: 'POST', body: { ref: 'main', inputs: { kind: 'due', id: '', dry_run: 'false' } } });
+    } else if (job === 'friday') {
+      // Surah Al-Kahf: started before 14:00 it waits and posts on time; later starts are retries that post
+      // only what this Friday still misses (friday.yml "due" mode)
+      await gh(`/repos/${REPO}/actions/workflows/friday.yml/dispatches`, { method: 'POST', body: { ref: 'main', inputs: { part: 'due', dry_run: 'false' } } });
     } else if (job === 'generate') {
       await gh(`/repos/${REPO}/actions/workflows/generate.yml/dispatches`, { method: 'POST', body: { ref: 'main', inputs: { auto: 'true' } } });
     } else {

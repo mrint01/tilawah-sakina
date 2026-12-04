@@ -120,6 +120,11 @@ export default async function handler(req, res) {
         if (b.id && !/^\d{8}-\d{6}-(ayah|tasbih|dua|asma|quiz|story)$/.test(b.id)) return send(res, 400, { error: 'Unknown reel.' });
         await dispatch('post.yml', { dry_run: 'false', id: b.id || '', slot: b.id && /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(b.slot || '') ? b.slot : '', kind: ['ayah', 'dua', 'asma', 'tasbih', 'quiz', 'story'].includes(b.kind) ? b.kind : 'auto' });
         break;
+      case 'post_weekly':
+        // "Publish now" on a Friday reel (Surah Al-Kahf part 1 or 2): posts that video right away
+        if (!/^kahf-part[12]$/.test(b.id || '')) return send(res, 400, { error: 'Unknown weekly reel.' });
+        await dispatch('friday.yml', { part: b.id, dry_run: 'false' });
+        break;
       case 'generate': {
         // From the "Make reels" popup: a list of jobs (surah / start ayah / reciter, a tasbih kind, a dua kind,
         // a name of Allah, or a quiz level).

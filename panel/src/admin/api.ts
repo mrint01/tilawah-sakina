@@ -139,6 +139,7 @@ export type Action =
   | { type: 'toggle'; enabled: boolean }
   | { type: 'settings'; settings: { config?: { buffer_days?: number; reciters?: Record<string, string> }; panel?: { name: string } } }
   | { type: 'post_now'; kind?: Kind; id?: string; slot?: string }
+  | { type: 'post_weekly'; id: string }
   | { type: 'slot_resolve'; slot: string }
   | { type: 'schedule'; id: string; at: string | null; slot?: string }
   | { type: 'generate'; ayah?: number; tasbih?: number; jobs?: MakeJob[] };

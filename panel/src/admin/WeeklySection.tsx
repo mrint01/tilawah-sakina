@@ -1,9 +1,10 @@
 import { useState } from 'react';
-import { CalendarSync, ChevronDown, ExternalLink } from 'lucide-react';
+import { CalendarSync, ChevronDown, ExternalLink, Send } from 'lucide-react';
 import { cn } from './cn';
 import { slot, type PanelState, type WeeklyReel } from './api';
 import { ManualPost } from './ManualPost';
-import { ago, Badge } from './ui';
+import { useAct } from './hooks';
+import { ago, Badge, Modal } from './ui';
 
 /** Next Friday at the reel's time (Tunisia = UTC+1, no daylight saving), as a Date. */
 function nextFriday(time: string, now = new Date()) {
@@ -63,6 +64,7 @@ function WeeklyRow({ s, w, open, onToggle }: { s: PanelState; w: WeeklyReel; ope
           <video key={w.id} src={`/api/video?id=${encodeURIComponent(w.id)}${w.made ? `&v=${encodeURIComponent(w.made)}` : ''}#t=0.5`} controls playsInline preload="metadata"
             className="mx-auto aspect-[9/16] max-h-[60vh] w-auto rounded-lg border border-paper-line bg-black" />
           <p className="whitespace-pre-wrap rounded-lg border border-paper-line bg-paper-alt p-3 text-sm">{w.caption}</p>
+          <PublishWeekly s={s} w={w} />
           <ManualPost reel={w} weekly />
           {last?.permalink && (
             <a href={last.permalink} target="_blank" rel="noreferrer" className="flex items-center gap-1 text-xs text-accent hover:underline">
@@ -72,5 +74,33 @@ function WeeklyRow({ s, w, open, onToggle }: { s: PanelState; w: WeeklyReel; ope
         </div>
       )}
     </li>
+  );
+}
+
+/** "Publish now" for a Friday reel: posts this part on Instagram right away (it is not taken out of the Friday plan). */
+function PublishWeekly({ s, w }: { s: PanelState; w: WeeklyReel }) {
+  const act = useAct('Publishing started: a long video takes about 10–20 minutes to go live');
+  const [ask, setAsk] = useState(false);
+  return (
+    <>
+      <button type="button" disabled={!s.instagram || act.isPending} onClick={() => setAsk(true)}
+        title={!s.instagram ? 'Connect Instagram first' : 'Publish this video on Instagram now'}
+        className="flex h-10 w-full cursor-pointer items-center justify-center gap-2 rounded-lg bg-accent px-3 text-sm font-semibold text-white hover:bg-accent-dark disabled:cursor-default disabled:opacity-40">
+        <Send className="h-4 w-4" aria-hidden="true" /> Publish now
+      </button>
+      <Modal open={ask} onClose={() => setAsk(false)} title="Publish this video now?" icon={Send}
+        text="It goes to Instagram right away with its caption and cover. It still posts again every Friday as planned.">
+        <p className="text-sm font-semibold">{w.title}</p>
+        <div className="flex justify-end gap-2 pt-1">
+          <button type="button" autoFocus onClick={() => setAsk(false)}
+            className="h-10 cursor-pointer rounded-lg border border-paper-line px-4 text-sm font-medium text-ink-soft hover:bg-paper-alt">Cancel</button>
+          <button type="button" disabled={act.isPending}
+            onClick={() => act.mutate({ type: 'post_weekly', id: w.id }, { onSuccess: () => setAsk(false) })}
+            className="flex h-10 cursor-pointer items-center gap-2 rounded-lg bg-accent px-4 text-sm font-semibold text-white hover:bg-accent-dark disabled:opacity-50">
+            <Send className="h-4 w-4" aria-hidden="true" /> Publish now
+          </button>
+        </div>
+      </Modal>
+    </>
   );
 }

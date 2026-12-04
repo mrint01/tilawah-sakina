@@ -1,18 +1,23 @@
 name: Friday Al-Kahf
 
 # Every Friday: Surah Al-Kahf part 1 at 14:00 and part 2 at 14:10 (Tunisia, UTC+1 = 13:00 / 13:10 UTC).
-# The two videos stay in the 'weekly' release for good; state/weekly.json has their captions.
+# The two videos stay in the 'weekly' release for good; state/weekly.json has their captions and every post.
+#
+# Started in "due" mode, it posts every part not yet posted this Friday (Tunisia date), in order, 10 minutes
+# apart, and waits until 14:00 when started early. So it can be started many times: the Vercel cron
+# (panel/vercel.json) starts it at 13:xx Tunisia to be ready on time, then again in the next hours as a
+# retry; GitHub's own schedule below is only a late backup (it often runs hours late).
 on:
   schedule:
-    - cron: "0 13 * * 5"
-    - cron: "10 13 * * 5"
+    - cron: "30 12 * * 5"
+    - cron: "0,30 13-16 * * 5"
   workflow_dispatch:
     inputs:
       part:
-        description: "Which video"
+        description: "Which video (due = whatever this Friday still needs)"
         type: choice
-        options: [kahf-part1, kahf-part2]
-        default: kahf-part1
+        options: [due, kahf-part1, kahf-part2]
+        default: due
       dry_run:
         description: "Only publish the video link, don't post to Instagram"
         type: boolean
@@ -23,14 +28,15 @@ permissions:
   pages: write
   id-token: write
 
+# own group (it only touches state/weekly.json): a retry waits for a running post instead of starting a 2nd one
 concurrency:
-  group: queue-state
+  group: friday
   cancel-in-progress: false
 
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -39,82 +45,105 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Pick this Friday's video
+      - name: Pick the videos this Friday still needs
         id: pick
         env:
-          CRON: ${{ github.event.schedule }}
-          PART: ${{ inputs.part }}
+          PART: ${{ inputs.part || 'due' }}
         run: |
-          id=$(python3 weekly.py which "${CRON:-$PART}")
-          echo "id=$id" >> "$GITHUB_OUTPUT"
-          echo "Posting $id"
+          if [ "$PART" = due ]; then ids=$(python3 weekly.py due); else ids="$PART"; fi
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"
+          echo "To post: ${ids:-nothing (not Friday, or already posted)}"
 
-      - name: Download the video
+      - name: Download the videos
+        if: steps.pick.outputs.ids != ''
         run: |
           mkdir -p site/w
-          gh release download weekly -p "${{ steps.pick.outputs.id }}.mp4" -D site/w
-          # the grid cover (title centred), if this video has one
-          gh release download weekly -p "${{ steps.pick.outputs.id }}-cover.jpg" -D site/w || true
+          for id in ${{ steps.pick.outputs.ids }}; do
+            gh release download weekly -p "$id.mp4" -D site/w
+            # the grid cover (title centred), if this video has one
+            gh release download weekly -p "$id-cover.jpg" -D site/w || true
+          done
           echo '<!doctype html><title>Tilawah Sakina</title><p>Reel hosting for @tilawah.sakina</p>' > site/index.html
 
       - name: Convert to Instagram's standard format
-        if: true
+        if: steps.pick.outputs.ids != ''
         run: |
           # Instagram processes full-range (yuvj420p) video but then fails to publish it: re-encode to
           # standard yuv420p (tv range, BT.709), AAC 48 kHz, moov atom first.
-          f=site/w/${{ steps.pick.outputs.id }}.mp4
           # newer GitHub machines (Ubuntu 26.04) have no ffmpeg built in: refresh the package list, then install
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
           ffmpeg -version | head -1
+          for id in ${{ steps.pick.outputs.ids }}; do
+          f=site/w/$id.mp4
           ffmpeg -y -loglevel error -i "$f" -vf "scale=in_range=full:out_range=tv,format=yuv420p" \
             -c:v libx264 -preset medium -crf 20 -profile:v high -level 4.1 -r 30 \
             -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 \
             -c:a aac -b:a 160k -ar 48000 -ac 2 -movflags +faststart /tmp/n.mp4
           mv /tmp/n.mp4 "$f"
           ffprobe -v error -show_entries stream=codec_name,pix_fmt,width,height,sample_rate -of compact "$f"
+          done
 
       - uses: actions/upload-pages-artifact@v3
+        if: steps.pick.outputs.ids != ''
         with:
           path: site
 
       - name: Let the artifact settle
+        if: steps.pick.outputs.ids != ''
         run: sleep 20
 
       - name: Deploy Pages
         id: deploy
+        if: steps.pick.outputs.ids != ''
         uses: actions/deploy-pages@v4
 
-      - name: Check the link works
+      - name: Check the links work
+        if: steps.pick.outputs.ids != ''
         run: |
-          url="${{ steps.deploy.outputs.page_url }}w/${{ steps.pick.outputs.id }}.mp4"
-          echo "VIDEO_URL=$url" >> "$GITHUB_ENV"
-          [ -f "site/w/${{ steps.pick.outputs.id }}-cover.jpg" ] && echo "COVER_URL=${url%.mp4}-cover.jpg" >> "$GITHUB_ENV"
-          for i in 1 2 3 4 5 6; do
-            code=$(curl -s -o /dev/null -w "%{http_code} %{content_type}" "$url")
-            echo "$code"; case "$code" in 200*) exit 0;; esac; sleep 10
+          for id in ${{ steps.pick.outputs.ids }}; do
+            url="${{ steps.deploy.outputs.page_url }}w/$id.mp4"
+            for i in 1 2 3 4 5 6 7; do
+              code=$(curl -s -o /dev/null -w "%{http_code} %{content_type}" "$url")
+              echo "$id $code"; case "$code" in 200*) continue 2;; esac; sleep 10
+            done
+            exit 1
           done
-          exit 1
 
-      - name: Post to Instagram
-        if: ${{ !inputs.dry_run }}
+      - name: Post to Instagram (and save each post right away)
+        if: ${{ steps.pick.outputs.ids != '' && !inputs.dry_run }}
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          PAGE: ${{ steps.deploy.outputs.page_url }}
+          MANUAL: ${{ inputs.part != '' && inputs.part != 'due' }}
         run: |
           if [ -z "$IG_ACCESS_TOKEN" ]; then
-            echo "::warning::Instagram is not connected yet: post ${{ steps.pick.outputs.id }} by hand."
+            echo "::warning::Instagram is not connected yet: post ${{ steps.pick.outputs.ids }} by hand."
             exit 0
           fi
-          python3 weekly.py post "${{ steps.pick.outputs.id }}" --url "$VIDEO_URL" ${COVER_URL:+--cover-url "$COVER_URL"}
-
-      - name: Save when it went out
-        if: ${{ !inputs.dry_run }}
-        run: |
           git config user.name "tilawah-sakina-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/weekly.json
-          git diff --cached --quiet && exit 0
-          git commit -m "Friday: posted ${{ steps.pick.outputs.id }}"
-          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
-          exit 1
+          # started early by the cron: be ready, then post at 14:00 on the minute
+          [ "$MANUAL" = true ] || python3 weekly.py wait
+          first=1
+          for id in ${{ steps.pick.outputs.ids }}; do
+            # parts go out 10 minutes apart
+            [ $first = 1 ] || sleep 600
+            # a retry started meanwhile may have posted it already
+            git fetch -q origin main && git reset -q --hard origin/main
+            if [ "$MANUAL" != true ] && ! python3 weekly.py due | grep -qw "$id"; then echo "$id already posted"; continue; fi
+            cover=""; [ -f "site/w/$id-cover.jpg" ] && cover="${PAGE}w/$id-cover.jpg"
+            python3 weekly.py post "$id" --url "${PAGE}w/$id.mp4" ${cover:+--cover-url "$cover"} --out /tmp/rec.json
+            first=0
+            # save it now, on top of the newest main (no rebase conflicts), so a retry never posts it twice
+            for i in 1 2 3 4 5; do
+              git fetch -q origin main && git reset -q --hard origin/main
+              python3 weekly.py record /tmp/rec.json
+              git add state/weekly.json
+              git diff --cached --quiet && break
+              git commit -qm "Friday: posted $id"
+              git push -q && break
+              sleep 5
+            done
+          done
