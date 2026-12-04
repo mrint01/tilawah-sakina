@@ -6443,6 +6443,155 @@
       "review": "Claude routine: all checks true, preview frames render cleanly",
       "created": "2026-12-04T03:26:37+00:00",
       "reviewed": "2026-12-04T03:38:34+00:00"
+    },
+    {
+      "id": "20261204-033530-ayah",
+      "kind": "ayah",
+      "caption": "Say, O Allāh, Owner of Sovereignty, You give sovereignty to whom You will and You take sovereignty away from whom You will.\n\nSurah Ali 'Imran (Family of Imran) · 3:26-28\nRecited by Ahmed Al-Ajamy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #aliimran #alajamy",
+      "duration": 85.9,
+      "passage": [
+        3,
+        26
+      ],
+      "ref": "3:26-28",
+      "whole_surah": false,
+      "surah": "Ali 'Imran",
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Surah Ali 'Imran 3:26-28 · Ahmed Al-Ajamy",
+      "background": "misty forest",
+      "cover": true,
+      "size_mb": 126.4,
+      "mean_volume_db": -16.8,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": false
+      },
+      "status": "rejected",
+      "review": "failed automatic checks",
+      "created": "2026-12-04T03:36:00+00:00"
+    },
+    {
+      "id": "20261204-033616-dua",
+      "kind": "dua",
+      "caption": "Say this after your salah 🤍\n\nO Allah, I ask You O Allah, as You are The One, The Only, AS-Samad, The One who begets not, nor was He begotten and there is none like unto Him that You forgive me my sins for verily You are The Oft-Forgiving, Most-Merciful.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#afterSalah #dua #adhkar #salah #islam",
+      "duration": 23.8,
+      "category": "after_salah",
+      "dua_id": 63,
+      "source": "Hisn al-Muslim",
+      "title": "Dua after salah · O Allah, I ask You O Allah, as You are The…",
+      "cover": true,
+      "size_mb": 1.6,
+      "mean_volume_db": -20.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-04T03:36:21+00:00"
+    },
+    {
+      "id": "20261204-033635-asma",
+      "kind": "asma",
+      "caption": "الْبَارِئُ · Al Baari\nThe Maker of Order\n\nName 12 of 99. Follow so you don't miss the next one 🤍\n\n\"He is Allāh, the Creator, the Producer, the Fashioner; to Him belong the best names. Whatever is in the heavens and earth is exalting Him. And He is the Exalted in Might, the Wise.\" (Al-Hashr 59:24)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 26.4,
+      "number": 12,
+      "reciter": "Mishary Alafasy",
+      "title": "Name 12 of 99 · Al Baari · The Maker of Order",
+      "cover": true,
+      "size_mb": 1.8,
+      "mean_volume_db": -20.1,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-04T03:36:41+00:00"
+    },
+    {
+      "id": "20261204-033716-tasbih",
+      "kind": "tasbih",
+      "caption": "The best dhikr is La ilaha illallah (Tirmidhi). Count down with me 🤍\n\n33× La ilaha illallah. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#dhikr #tawheed #tasbih #islam #reminder",
+      "duration": 60.0,
+      "set": "tahlil",
+      "title": "33× La ilaha illallah",
+      "cover": true,
+      "size_mb": 4.9,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-04T03:37:24+00:00"
+    },
+    {
+      "id": "20261204-034123-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: medium.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Al-Muzzammil · 2) Ar-Rahman · 3) Al-Insan · 4) Luqman · 5) Al-Waqi'ah\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 97.9,
+      "level": "medium",
+      "questions": [
+        [
+          73,
+          2,
+          3
+        ],
+        [
+          55,
+          1,
+          2
+        ],
+        [
+          76,
+          25,
+          26
+        ],
+        [
+          31,
+          1,
+          2
+        ],
+        [
+          56,
+          8,
+          9
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · medium · Al-Muzzammil, Ar-Rahman, Al-Insan, Luqman, Al-Waqi'ah",
+      "cover": true,
+      "size_mb": 3.3,
+      "mean_volume_db": -25.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-04T03:41:34+00:00"
     }
   ],
   "slots": {
