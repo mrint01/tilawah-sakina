@@ -4,7 +4,8 @@ on:
   schedule:
     # Every hour at 7 past: posts the slot that is due (pipeline.py SLOTS, Tunisia time) if it is not posted yet.
     # GitHub sometimes skips scheduled runs for hours; the next run catches up (up to 3 hours late, a slot posts once).
-    # The panel (Vercel cron, api/tick.js) also starts this at every slot, as a second trigger.
+    # The panel (Vercel cron, api/tick.js) starts this on time at every slot (post-at.yml), then again in the 3 hours
+    # after it as retries (up to SLOT_TRIES = 5 attempts per slot).
     - cron: "7 * * * *"
   workflow_dispatch:
     inputs:

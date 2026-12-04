@@ -445,7 +445,7 @@ def next_item(slot=None, kind=None):
 # a late or skipped GitHub run is caught up by the next hourly run, and a slot that could not be posted in time is
 # kept as "missed" with the reason (shown in the panel).
 SLOT_LATE_H = 3           # a slot may still be posted up to 3 hours late (and never after the next slot starts)
-SLOT_TRIES = 3            # posting attempts per slot
+SLOT_TRIES = 5            # posting attempts per slot (within SLOT_LATE_H)
 SLOTS_FROM = "2026-11-25 06:00"   # tracking starts here (older slots are not reported)
 
 
