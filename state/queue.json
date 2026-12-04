@@ -6500,9 +6500,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-04T03:36:21+00:00"
+      "status": "approved",
+      "review": "Claude routine: arch, Arabic, source and handle all render cleanly in all frames",
+      "created": "2026-12-04T03:36:21+00:00",
+      "reviewed": "2026-12-04T12:38:42+00:00"
     },
     {
       "id": "20261204-033635-asma",
@@ -6523,9 +6524,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-04T03:36:41+00:00"
+      "status": "approved",
+      "review": "Claude routine: dark green design, name 12/99, ayah and 12 filled dots correct",
+      "created": "2026-12-04T03:36:41+00:00",
+      "reviewed": "2026-12-04T12:38:42+00:00"
     },
     {
       "id": "20261204-033716-tasbih",
@@ -6545,9 +6547,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-04T03:37:24+00:00"
+      "status": "approved",
+      "review": "Claude routine: countdown decreases 30 to 1, Kaaba and text render cleanly",
+      "created": "2026-12-04T03:37:24+00:00",
+      "reviewed": "2026-12-04T12:38:42+00:00"
     },
     {
       "id": "20261204-034123-quiz",
@@ -6595,9 +6598,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-04T03:41:34+00:00"
+      "status": "approved",
+      "review": "Claude routine: 5 questions, Arabic and answer boxes clean, timer shown",
+      "created": "2026-12-04T03:41:34+00:00",
+      "reviewed": "2026-12-04T12:38:42+00:00"
     }
   ],
   "slots": {
