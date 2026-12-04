@@ -6109,10 +6109,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all frames clean, answer box green on answer frame, Arabic fine",
       "created": "2026-12-02T02:52:23+00:00",
-      "reviewed": "2026-12-02T03:38:42+00:00"
+      "reviewed": "2026-12-02T03:38:42+00:00",
+      "posted": "2026-12-04T20:14:35+00:00",
+      "ig_media_id": "18133056598863907",
+      "permalink": "https://www.instagram.com/reel/DgiiUYEhxyz/"
     },
     {
       "id": "20261202-235943-ayah",
@@ -7237,6 +7240,18 @@
       "reason": null,
       "posted": "2026-12-04T17:07:24+00:00",
       "late_min": 7
+    },
+    "2026-12-04 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261202-025210-quiz",
+      "title": "Guess the surah · medium · Al-Waqi'ah, Ar-Rahman, Al-Muzzammil, Al-Insan, Maryam",
+      "tries": 1,
+      "started": "2026-12-04T20:11:46+00:00",
+      "at": "2026-12-04T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-04T20:14:35+00:00",
+      "late_min": 14
     }
   },
   "last_auto": "2026-12-04"
