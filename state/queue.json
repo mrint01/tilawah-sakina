@@ -6029,10 +6029,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: dark green design correct, 10/99 dots, Arabic and ayah render fine",
       "created": "2026-12-02T02:48:50+00:00",
-      "reviewed": "2026-12-02T03:38:42+00:00"
+      "reviewed": "2026-12-02T03:38:42+00:00",
+      "posted": "2026-12-04T11:42:08+00:00",
+      "ig_media_id": "18022053524967785",
+      "permalink": "https://www.instagram.com/reel/DghntqXBcol/"
     },
     {
       "id": "20261202-024935-tasbih",
@@ -7203,6 +7206,18 @@
       "reason": null,
       "posted": "2026-12-04T05:53:48+00:00",
       "late_min": 53
+    },
+    "2026-12-04 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261202-024843-asma",
+      "title": "Name 10 of 99 · Al Mutakabbir · The Greatest",
+      "tries": 1,
+      "started": "2026-12-04T11:40:06+00:00",
+      "at": "2026-12-04T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-04T11:42:08+00:00",
+      "late_min": 42
     }
   },
   "last_auto": "2026-12-04"
