@@ -6202,10 +6202,14 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all checks true, preview renders cleanly (Arabic, layout, kind-specific elements OK)",
       "created": "2026-12-03T00:02:44+00:00",
-      "reviewed": "2026-12-03T03:38:57+00:00"
+      "reviewed": "2026-12-03T03:38:57+00:00",
+      "posted": "2026-12-05T11:12:31+00:00",
+      "ig_media_id": "17933165508429596",
+      "permalink": "https://www.instagram.com/reel/DgkJHkkB-C6/",
+      "made_up": "2026-12-05 06:00"
     },
     {
       "id": "20261203-000255-asma",
@@ -7303,13 +7307,16 @@
     },
     "2026-12-05 06:00": {
       "kind": "dua",
-      "status": "missed",
+      "status": "posted",
       "id": "20261203-000238-dua",
       "title": "Morning adhkar · O Allah, what blessing I or any of Your…",
       "tries": 3,
       "started": "2026-12-05T07:01:00+00:00",
       "at": "2026-12-05T06:00:00+01:00",
-      "reason": "Posting failed: see the run on GitHub"
+      "reason": "Posting failed: see the run on GitHub",
+      "recovered": true,
+      "posted": "2026-12-05T11:12:31+00:00",
+      "late_min": 372
     },
     "2026-12-05 12:00": {
       "kind": "asma",
