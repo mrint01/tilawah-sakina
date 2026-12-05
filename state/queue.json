@@ -6259,10 +6259,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all checks true, preview renders cleanly (Arabic, layout, kind-specific elements OK)",
       "created": "2026-12-03T00:03:37+00:00",
-      "reviewed": "2026-12-03T03:38:57+00:00"
+      "reviewed": "2026-12-03T03:38:57+00:00",
+      "posted": "2026-12-05T17:03:29+00:00",
+      "ig_media_id": "17915904294580010",
+      "permalink": "https://www.instagram.com/reel/DgkxP_St8Fc/"
     },
     {
       "id": "20261203-000712-quiz",
@@ -7344,6 +7347,18 @@
       "reason": null,
       "posted": "2026-12-05T14:04:38+00:00",
       "late_min": 4
+    },
+    "2026-12-05 18:00": {
+      "kind": "tasbih",
+      "status": "posted",
+      "id": "20261203-000330-tasbih",
+      "title": "33× SubhanAllah",
+      "tries": 1,
+      "started": "2026-12-05T17:00:25+00:00",
+      "at": "2026-12-05T18:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-05T17:03:29+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-05"
