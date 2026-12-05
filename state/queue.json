@@ -6226,10 +6226,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all checks true, preview renders cleanly (Arabic, layout, kind-specific elements OK)",
       "created": "2026-12-03T00:03:01+00:00",
-      "reviewed": "2026-12-03T03:38:57+00:00"
+      "reviewed": "2026-12-03T03:38:57+00:00",
+      "posted": "2026-12-05T11:07:53+00:00",
+      "ig_media_id": "18113308052182234",
+      "permalink": "https://www.instagram.com/reel/DgkIlAiCC4R/"
     },
     {
       "id": "20261203-000330-tasbih",
@@ -7307,6 +7310,18 @@
       "started": "2026-12-05T07:01:00+00:00",
       "at": "2026-12-05T06:00:00+01:00",
       "reason": "Posting failed: see the run on GitHub"
+    },
+    "2026-12-05 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261203-000255-asma",
+      "title": "Name 11 of 99 · Al Khaaliq · The Creator",
+      "tries": 1,
+      "started": "2026-12-05T11:05:29+00:00",
+      "at": "2026-12-05T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-05T11:07:53+00:00",
+      "late_min": 7
     }
   },
   "last_auto": "2026-12-05"
