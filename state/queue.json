@@ -6313,10 +6313,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all checks true, preview renders cleanly (Arabic, layout, kind-specific elements OK)",
       "created": "2026-12-03T00:07:22+00:00",
-      "reviewed": "2026-12-03T03:38:57+00:00"
+      "reviewed": "2026-12-03T03:38:57+00:00",
+      "posted": "2026-12-05T20:03:08+00:00",
+      "ig_media_id": "18359859691172618",
+      "permalink": "https://www.instagram.com/reel/DglFzGaAKvA/"
     },
     {
       "id": "20261204-032250-ayah",
@@ -7358,6 +7361,18 @@
       "at": "2026-12-05T18:00:00+01:00",
       "reason": null,
       "posted": "2026-12-05T17:03:29+00:00",
+      "late_min": 3
+    },
+    "2026-12-05 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261203-000712-quiz",
+      "title": "Guess the surah · medium · Ar-Rahman, Al-Waqi'ah, Al-Muzzammil, Nuh, Al-Insan",
+      "tries": 1,
+      "started": "2026-12-05T20:00:18+00:00",
+      "at": "2026-12-05T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-05T20:03:08+00:00",
       "late_min": 3
     }
   },
