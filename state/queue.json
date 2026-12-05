@@ -6611,6 +6611,36 @@
       "review": "Claude routine: 5 questions, Arabic and answer boxes clean, timer shown",
       "created": "2026-12-04T03:41:34+00:00",
       "reviewed": "2026-12-04T12:38:42+00:00"
+    },
+    {
+      "id": "20261205-025054-ayah",
+      "kind": "ayah",
+      "caption": "[Moses] said, My Lord, expand [i.e., relax] for me my breast [with assurance].\n\nSurah Taha (Ta-Ha) · 20:25-39\nRecited by Yasser Al-Dosari\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #taha #aldosari",
+      "duration": 75.6,
+      "passage": [
+        20,
+        25
+      ],
+      "ref": "20:25-39",
+      "whole_surah": false,
+      "surah": "Taha",
+      "reciter": "Yasser Al-Dosari",
+      "title": "Surah Taha 20:25-39 · Yasser Al-Dosari",
+      "background": "misty forest",
+      "cover": true,
+      "size_mb": 119.8,
+      "mean_volume_db": -16.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": false
+      },
+      "status": "rejected",
+      "review": "failed automatic checks",
+      "created": "2026-12-05T02:51:27+00:00"
     }
   ],
   "slots": {
@@ -7269,5 +7299,5 @@
       "late_min": 11
     }
   },
-  "last_auto": "2026-12-04"
+  "last_auto": "2026-12-05"
 }
