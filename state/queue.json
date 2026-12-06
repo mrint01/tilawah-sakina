@@ -6482,10 +6482,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all checks true, preview frames render cleanly",
       "created": "2026-12-04T03:26:37+00:00",
-      "reviewed": "2026-12-04T03:38:34+00:00"
+      "reviewed": "2026-12-04T03:38:34+00:00",
+      "posted": "2026-12-06T20:03:57+00:00",
+      "ig_media_id": "18611691964067634",
+      "permalink": "https://www.instagram.com/reel/Dgnqsu6gaeq/"
     },
     {
       "id": "20261204-033530-ayah",
@@ -7618,6 +7621,18 @@
       "at": "2026-12-06T18:00:00+01:00",
       "reason": null,
       "posted": "2026-12-06T17:03:00+00:00",
+      "late_min": 3
+    },
+    "2026-12-06 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261204-032624-quiz",
+      "title": "Guess the surah · easy · Al-'Alaq, Al-Qari'ah, Al-Ikhlas, At-Tariq, Al-Kafirun",
+      "tries": 1,
+      "started": "2026-12-06T20:00:18+00:00",
+      "at": "2026-12-06T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-06T20:03:57+00:00",
       "late_min": 3
     }
   },
