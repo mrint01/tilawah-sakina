@@ -6350,10 +6350,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all checks true, preview frames render cleanly",
       "created": "2026-12-04T03:23:14+00:00",
-      "reviewed": "2026-12-04T03:38:34+00:00"
+      "reviewed": "2026-12-04T03:38:34+00:00",
+      "posted": "2026-12-06T23:03:23+00:00",
+      "ig_media_id": "18000972435109253",
+      "permalink": "https://www.instagram.com/reel/Dgn_QPQTu6o/"
     },
     {
       "id": "20261204-032339-dua",
@@ -7633,6 +7636,18 @@
       "at": "2026-12-06T21:00:00+01:00",
       "reason": null,
       "posted": "2026-12-06T20:03:57+00:00",
+      "late_min": 3
+    },
+    "2026-12-07 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261204-032250-ayah",
+      "title": "Surah Az-Zumar 39:53-58 · Maher Al-Muaiqly",
+      "tries": 1,
+      "started": "2026-12-06T23:00:18+00:00",
+      "at": "2026-12-07T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-06T23:03:23+00:00",
       "late_min": 3
     }
   },
