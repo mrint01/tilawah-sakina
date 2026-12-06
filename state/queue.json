@@ -6375,10 +6375,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all checks true, preview frames render cleanly",
       "created": "2026-12-04T03:23:47+00:00",
-      "reviewed": "2026-12-04T03:38:34+00:00"
+      "reviewed": "2026-12-04T03:38:34+00:00",
+      "posted": "2026-12-06T05:02:26+00:00",
+      "ig_media_id": "18082330400431987",
+      "permalink": "https://www.instagram.com/reel/DgmDjliuHcj/"
     },
     {
       "id": "20261204-032406-asma",
@@ -7574,6 +7577,18 @@
       "reason": null,
       "posted": "2026-12-05T23:04:28+00:00",
       "late_min": 4
+    },
+    "2026-12-06 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261204-032339-dua",
+      "title": "Dua after salah · O Allah, I take refuge in You from…",
+      "tries": 1,
+      "started": "2026-12-06T05:00:21+00:00",
+      "at": "2026-12-06T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-06T05:02:26+00:00",
+      "late_min": 2
     }
   },
   "last_auto": "2026-12-06"
