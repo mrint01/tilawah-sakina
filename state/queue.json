@@ -6428,10 +6428,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all checks true, preview frames render cleanly",
       "created": "2026-12-04T03:25:12+00:00",
-      "reviewed": "2026-12-04T03:38:34+00:00"
+      "reviewed": "2026-12-04T03:38:34+00:00",
+      "posted": "2026-12-06T17:03:00+00:00",
+      "ig_media_id": "18654937318015107",
+      "permalink": "https://www.instagram.com/reel/DgnV-pgzlfu/"
     },
     {
       "id": "20261204-032624-quiz",
@@ -7604,6 +7607,18 @@
       "reason": null,
       "posted": "2026-12-06T11:02:33+00:00",
       "late_min": 2
+    },
+    "2026-12-06 18:00": {
+      "kind": "tasbih",
+      "status": "posted",
+      "id": "20261204-032459-tasbih",
+      "title": "33× La ilaha illallah",
+      "tries": 1,
+      "started": "2026-12-06T17:00:19+00:00",
+      "at": "2026-12-06T18:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-06T17:03:00+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-06"
