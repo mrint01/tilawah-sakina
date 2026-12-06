@@ -6687,9 +6687,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-06T02:46:16+00:00"
+      "status": "rejected",
+      "review": "Claude routine: desert dunes background shows a person bowing/prostrating in frames 2-4 and a vehicle in frame 5",
+      "created": "2026-12-06T02:46:16+00:00",
+      "reviewed": "2026-12-06T03:38:34+00:00"
     },
     {
       "id": "20261206-024929-ayah",
@@ -6717,9 +6718,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-06T02:49:45+00:00"
+      "status": "approved",
+      "review": "Claude routine: waterfall/mountain background clean, Arabic and layout fine",
+      "created": "2026-12-06T02:49:45+00:00",
+      "reviewed": "2026-12-06T03:38:34+00:00"
     },
     {
       "id": "20261206-025009-dua",
@@ -6741,9 +6743,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-06T02:50:16+00:00"
+      "status": "approved",
+      "review": "Claude routine: arch layout and Arabic render correctly, text inside arch",
+      "created": "2026-12-06T02:50:16+00:00",
+      "reviewed": "2026-12-06T03:38:34+00:00"
     },
     {
       "id": "20261206-025026-asma",
@@ -6764,9 +6767,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-06T02:50:30+00:00"
+      "status": "approved",
+      "review": "Claude routine: dark green design, name 13/99, ayah and dots correct",
+      "created": "2026-12-06T02:50:30+00:00",
+      "reviewed": "2026-12-06T03:38:34+00:00"
     },
     {
       "id": "20261206-025057-tasbih",
@@ -6786,9 +6790,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-06T02:51:05+00:00"
+      "status": "approved",
+      "review": "Claude routine: countdown decreases 30 to 1, Kaaba and beads fine",
+      "created": "2026-12-06T02:51:05+00:00",
+      "reviewed": "2026-12-06T03:38:34+00:00"
     },
     {
       "id": "20261206-025149-quiz",
@@ -6836,9 +6841,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-06T02:51:58+00:00"
+      "status": "approved",
+      "review": "Claude routine: progress dots, answers A-D and green answer frame correct",
+      "created": "2026-12-06T02:51:58+00:00",
+      "reviewed": "2026-12-06T03:38:34+00:00"
     }
   ],
   "slots": {
