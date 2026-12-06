@@ -6660,6 +6660,185 @@
       "status": "rejected",
       "review": "failed automatic checks",
       "created": "2026-12-05T02:51:27+00:00"
+    },
+    {
+      "id": "20261206-024605-ayah",
+      "kind": "ayah",
+      "caption": "Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding.\n\nSurah Ali 'Imran (Family of Imran) · 3:190-192\nRecited by Mishary Alafasy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #aliimran #alafasy",
+      "duration": 66.4,
+      "passage": [
+        3,
+        190
+      ],
+      "ref": "3:190-192",
+      "whole_surah": false,
+      "surah": "Ali 'Imran",
+      "reciter": "Mishary Alafasy",
+      "title": "Surah Ali 'Imran 3:190-192 · Mishary Alafasy",
+      "background": "desert dunes",
+      "cover": true,
+      "size_mb": 24.1,
+      "mean_volume_db": -20.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-06T02:46:16+00:00"
+    },
+    {
+      "id": "20261206-024929-ayah",
+      "kind": "ayah",
+      "caption": "And when they have [nearly] fulfilled their term, either retain them according to acceptable terms or part with them according to acceptable terms.\n\nSurah At-Talaq (The Divorce) · 65:2-5\nRecited by Maher Al-Muaiqly\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #attalaq #almuaiqly",
+      "duration": 86.7,
+      "passage": [
+        65,
+        2
+      ],
+      "ref": "65:2-5",
+      "whole_surah": false,
+      "surah": "At-Talaq",
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Surah At-Talaq 65:2-5 · Maher Al-Muaiqly",
+      "background": "waterfall",
+      "cover": true,
+      "size_mb": 71.2,
+      "mean_volume_db": -13.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-06T02:49:45+00:00"
+    },
+    {
+      "id": "20261206-025009-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nI am pleased with Allah as a Lord, and Islam as a religion and Muhammad as a Prophet.\n\nSay it 3 times.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 44.3,
+      "category": "morning",
+      "dua_id": 87,
+      "source": "Hisn al-Muslim",
+      "title": "Morning adhkar · I am pleased with Allah as a Lord, and Islam…",
+      "cover": true,
+      "size_mb": 2.4,
+      "mean_volume_db": -19.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-06T02:50:16+00:00"
+    },
+    {
+      "id": "20261206-025026-asma",
+      "kind": "asma",
+      "caption": "الْمُصَوِّرُ · Al Musawwir\nThe Shaper of Beauty\n\nName 13 of 99. Follow so you don't miss the next one 🤍\n\n\"He is Allāh, the Creator, the Producer, the Fashioner; to Him belong the best names. Whatever is in the heavens and earth is exalting Him. And He is the Exalted in Might, the Wise.\" (Al-Hashr 59:24)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 22.9,
+      "number": 13,
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Name 13 of 99 · Al Musawwir · The Shaper of Beauty",
+      "cover": true,
+      "size_mb": 1.5,
+      "mean_volume_db": -17.2,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-06T02:50:30+00:00"
+    },
+    {
+      "id": "20261206-025057-tasbih",
+      "kind": "tasbih",
+      "caption": "Alhamdulillah fills the scale (Muslim). 33 times, one minute 🤍\n\n33× Alhamdulillah. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#alhamdulillah #dhikr #tasbih #gratitude #islam",
+      "duration": 60.0,
+      "set": "alhamdulillah",
+      "title": "33× Alhamdulillah",
+      "cover": true,
+      "size_mb": 4.8,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-06T02:51:05+00:00"
+    },
+    {
+      "id": "20261206-025149-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: easy.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Az-Zalzalah · 2) Al-A'la · 3) An-Nazi'at · 4) Al-Ma'un · 5) An-Nasr\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 105.1,
+      "level": "easy",
+      "questions": [
+        [
+          99,
+          6,
+          7
+        ],
+        [
+          87,
+          12,
+          13
+        ],
+        [
+          79,
+          12,
+          13
+        ],
+        [
+          107,
+          1,
+          2
+        ],
+        [
+          110,
+          1,
+          2
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · easy · Az-Zalzalah, Al-A'la, An-Nazi'at, Al-Ma'un, An-Nasr",
+      "cover": true,
+      "size_mb": 3.6,
+      "mean_volume_db": -23.7,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-06T02:51:58+00:00"
     }
   ],
   "slots": {
@@ -7391,5 +7570,5 @@
       "late_min": 4
     }
   },
-  "last_auto": "2026-12-05"
+  "last_auto": "2026-12-06"
 }
