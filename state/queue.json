@@ -6758,10 +6758,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: arch layout and Arabic render correctly, text inside arch",
       "created": "2026-12-06T02:50:16+00:00",
-      "reviewed": "2026-12-06T03:38:34+00:00"
+      "reviewed": "2026-12-06T03:38:34+00:00",
+      "posted": "2026-12-07T05:03:15+00:00",
+      "ig_media_id": "17992268979102098",
+      "permalink": "https://www.instagram.com/reel/DgoocprhLbs/"
     },
     {
       "id": "20261206-025026-asma",
@@ -7833,6 +7836,18 @@
       "at": "2026-12-07T00:00:00+01:00",
       "reason": null,
       "posted": "2026-12-06T23:03:23+00:00",
+      "late_min": 3
+    },
+    "2026-12-07 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261206-025009-dua",
+      "title": "Morning adhkar · I am pleased with Allah as a Lord, and Islam…",
+      "tries": 1,
+      "started": "2026-12-07T05:00:22+00:00",
+      "at": "2026-12-07T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-07T05:03:15+00:00",
       "late_min": 3
     }
   },
