@@ -6745,10 +6745,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: waterfall/mountain background clean, Arabic and layout fine",
       "created": "2026-12-06T02:49:45+00:00",
-      "reviewed": "2026-12-06T03:38:34+00:00"
+      "reviewed": "2026-12-06T03:38:34+00:00",
+      "posted": "2026-12-07T23:03:47+00:00",
+      "ig_media_id": "18112299965224076",
+      "permalink": "https://www.instagram.com/reel/DgqkD4DhI7b/"
     },
     {
       "id": "20261206-025009-dua",
@@ -7909,6 +7912,18 @@
       "reason": null,
       "posted": "2026-12-07T20:15:58+00:00",
       "late_min": 15
+    },
+    "2026-12-08 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261206-024929-ayah",
+      "title": "Surah At-Talaq 65:2-5 · Maher Al-Muaiqly",
+      "tries": 1,
+      "started": "2026-12-07T23:00:20+00:00",
+      "at": "2026-12-08T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-07T23:03:47+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-07"
