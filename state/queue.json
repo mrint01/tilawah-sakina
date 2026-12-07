@@ -6567,10 +6567,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: dark green design, name 12/99, ayah and 12 filled dots correct",
       "created": "2026-12-04T03:36:41+00:00",
-      "reviewed": "2026-12-04T12:38:42+00:00"
+      "reviewed": "2026-12-04T12:38:42+00:00",
+      "posted": "2026-12-07T11:02:20+00:00",
+      "ig_media_id": "17915074152575323",
+      "permalink": "https://www.instagram.com/reel/DgpRi19z7Hh/"
     },
     {
       "id": "20261204-033716-tasbih",
@@ -7849,6 +7852,18 @@
       "reason": null,
       "posted": "2026-12-07T05:03:15+00:00",
       "late_min": 3
+    },
+    "2026-12-07 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261204-033635-asma",
+      "title": "Name 12 of 99 · Al Baari · The Maker of Order",
+      "tries": 1,
+      "started": "2026-12-07T11:00:20+00:00",
+      "at": "2026-12-07T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-07T11:02:20+00:00",
+      "late_min": 2
     }
   },
   "last_auto": "2026-12-07"
