@@ -6803,10 +6803,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: dark green design, name 13/99, ayah and dots correct",
       "created": "2026-12-06T02:50:30+00:00",
-      "reviewed": "2026-12-06T03:38:34+00:00"
+      "reviewed": "2026-12-06T03:38:34+00:00",
+      "posted": "2026-12-08T11:02:33+00:00",
+      "ig_media_id": "18088000817709434",
+      "permalink": "https://www.instagram.com/reel/Dgr2W1-oXPE/"
     },
     {
       "id": "20261206-025057-tasbih",
@@ -8123,6 +8126,18 @@
       "at": "2026-12-08T06:00:00+01:00",
       "reason": null,
       "posted": "2026-12-08T05:02:31+00:00",
+      "late_min": 2
+    },
+    "2026-12-08 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261206-025026-asma",
+      "title": "Name 13 of 99 · Al Musawwir · The Shaper of Beauty",
+      "tries": 1,
+      "started": "2026-12-08T11:00:22+00:00",
+      "at": "2026-12-08T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-08T11:02:33+00:00",
       "late_min": 2
     }
   },
