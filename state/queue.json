@@ -7063,6 +7063,185 @@
       "review": "Claude routine: Arabic, options and timer render fine in all sampled frames",
       "created": "2026-12-07T02:56:51+00:00",
       "reviewed": "2026-12-07T03:38:34+00:00"
+    },
+    {
+      "id": "20261208-025331-ayah",
+      "kind": "ayah",
+      "caption": "And when My servants ask you, [O Muḥammad], concerning Me - indeed I am near.\n\nSurah Al-Baqarah (The Cow) · 2:186-187\nRecited by Maher Al-Muaiqly\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #albaqarah #almuaiqly",
+      "duration": 73.0,
+      "passage": [
+        2,
+        186
+      ],
+      "ref": "2:186-187",
+      "whole_surah": false,
+      "surah": "Al-Baqarah",
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Surah Al-Baqarah 2:186-187 · Maher Al-Muaiqly",
+      "background": "night sky stars",
+      "cover": true,
+      "size_mb": 23.1,
+      "mean_volume_db": -16.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-08T02:53:49+00:00"
+    },
+    {
+      "id": "20261208-025654-ayah",
+      "kind": "ayah",
+      "caption": "And [remember] when your Lord proclaimed, 'If you are grateful, I will surely increase you [in favor]; but if you deny, indeed, My punishment is severe.'.\n\nSurah Ibrahim (Abraham) · 14:7-9\nRecited by Maher Al-Muaiqly\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #ibrahim #almuaiqly",
+      "duration": 65.1,
+      "passage": [
+        14,
+        7
+      ],
+      "ref": "14:7-9",
+      "whole_surah": false,
+      "surah": "Ibrahim",
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Surah Ibrahim 14:7-9 · Maher Al-Muaiqly",
+      "background": "flowers meadow",
+      "cover": true,
+      "size_mb": 25.5,
+      "mean_volume_db": -19.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-08T02:57:06+00:00"
+    },
+    {
+      "id": "20261208-025726-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nAllah is Sufficient for me, none has the right to be worshipped except Him, upon Him I rely and He is Lord of the exalted throne.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 24.0,
+      "category": "morning",
+      "dua_id": 83,
+      "source": "Hisn al-Muslim",
+      "title": "Morning adhkar · Allah is Sufficient for me, none has the…",
+      "cover": true,
+      "size_mb": 1.5,
+      "mean_volume_db": -20.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-08T02:57:31+00:00"
+    },
+    {
+      "id": "20261208-025741-asma",
+      "kind": "asma",
+      "caption": "الْقَهَّارُ · Al Qahhaar\nThe Subduer\n\nName 15 of 99. Follow so you don't miss the next one 🤍\n\n\"Say, [O Muḥammad], \"I am only a warner, and there is not any deity except Allāh, the One, the Prevailing,\" (Sad 38:65)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 17.3,
+      "number": 15,
+      "reciter": "Mishary Alafasy",
+      "title": "Name 15 of 99 · Al Qahhaar · The Subduer",
+      "cover": true,
+      "size_mb": 1.2,
+      "mean_volume_db": -22.1,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-08T02:57:46+00:00"
+    },
+    {
+      "id": "20261208-025823-tasbih",
+      "kind": "tasbih",
+      "caption": "Send one salawat and Allah sends ten blessings upon you (Muslim). Here are 33 🤍\n\n33× Salawat upon the Prophet ﷺ. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#salawat #durood #dhikr #prophetmuhammad #islam",
+      "duration": 60.0,
+      "set": "salawat",
+      "title": "33× Salawat upon the Prophet ﷺ",
+      "cover": true,
+      "size_mb": 5.0,
+      "mean_volume_db": -40.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-08T02:58:36+00:00"
+    },
+    {
+      "id": "20261208-025925-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: easy.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Al-Buruj · 2) Al-Balad · 3) An-Nasr · 4) Ash-Shams · 5) Ad-Duhaa\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 90.9,
+      "level": "easy",
+      "questions": [
+        [
+          85,
+          14,
+          15
+        ],
+        [
+          90,
+          10,
+          11
+        ],
+        [
+          110,
+          1,
+          2
+        ],
+        [
+          91,
+          10,
+          11
+        ],
+        [
+          93,
+          5,
+          6
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · easy · Al-Buruj, Al-Balad, An-Nasr, Ash-Shams, Ad-Duhaa",
+      "cover": true,
+      "size_mb": 3.0,
+      "mean_volume_db": -23.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-08T02:59:35+00:00"
     }
   ],
   "slots": {
@@ -7926,5 +8105,5 @@
       "late_min": 3
     }
   },
-  "last_auto": "2026-12-07"
+  "last_auto": "2026-12-08"
 }
