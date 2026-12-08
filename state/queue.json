@@ -6883,10 +6883,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: progress dots, answers A-D and green answer frame correct",
       "created": "2026-12-06T02:51:58+00:00",
-      "reviewed": "2026-12-06T03:38:34+00:00"
+      "reviewed": "2026-12-06T03:38:34+00:00",
+      "posted": "2026-12-08T20:03:06+00:00",
+      "ig_media_id": "18053097548829207",
+      "permalink": "https://www.instagram.com/reel/Dgs0LR-gRVV/"
     },
     {
       "id": "20261207-024849-ayah",
@@ -8153,6 +8156,18 @@
       "at": "2026-12-08T18:00:00+01:00",
       "reason": null,
       "posted": "2026-12-08T17:03:12+00:00",
+      "late_min": 3
+    },
+    "2026-12-08 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261206-025149-quiz",
+      "title": "Guess the surah · easy · Az-Zalzalah, Al-A'la, An-Nazi'at, Al-Ma'un, An-Nasr",
+      "tries": 1,
+      "started": "2026-12-08T20:00:21+00:00",
+      "at": "2026-12-08T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-08T20:03:06+00:00",
       "late_min": 3
     }
   },
