@@ -6546,10 +6546,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: arch, Arabic, source and handle all render cleanly in all frames",
       "created": "2026-12-04T03:36:21+00:00",
-      "reviewed": "2026-12-04T12:38:42+00:00"
+      "reviewed": "2026-12-04T12:38:42+00:00",
+      "posted": "2026-12-08T05:02:31+00:00",
+      "ig_media_id": "18582703318077783",
+      "permalink": "https://www.instagram.com/reel/DgrNJ7cSiWH/"
     },
     {
       "id": "20261204-033635-asma",
@@ -8109,6 +8112,18 @@
       "reason": null,
       "posted": "2026-12-07T23:03:47+00:00",
       "late_min": 3
+    },
+    "2026-12-08 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261204-033616-dua",
+      "title": "Dua after salah · O Allah, I ask You O Allah, as You are The…",
+      "tries": 1,
+      "started": "2026-12-08T05:00:21+00:00",
+      "at": "2026-12-08T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-08T05:02:31+00:00",
+      "late_min": 2
     }
   },
   "last_auto": "2026-12-08"
