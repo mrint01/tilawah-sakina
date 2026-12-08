@@ -7090,9 +7090,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-08T02:53:49+00:00"
+      "status": "approved",
+      "review": "Claude routine: night sky bg, Arabic/English clean, refs 2:186-187 match",
+      "created": "2026-12-08T02:53:49+00:00",
+      "reviewed": "2026-12-08T03:38:50+00:00"
     },
     {
       "id": "20261208-025654-ayah",
@@ -7120,9 +7121,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-08T02:57:06+00:00"
+      "status": "rejected",
+      "review": "Claude routine: flower background shows a bee/insect (animal) in frames 4-5",
+      "created": "2026-12-08T02:57:06+00:00",
+      "reviewed": "2026-12-08T03:38:50+00:00"
     },
     {
       "id": "20261208-025726-dua",
@@ -7144,9 +7146,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-08T02:57:31+00:00"
+      "status": "approved",
+      "review": "Claude routine: text inside arch, all frames clean",
+      "created": "2026-12-08T02:57:31+00:00",
+      "reviewed": "2026-12-08T03:38:50+00:00"
     },
     {
       "id": "20261208-025741-asma",
@@ -7167,9 +7170,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-08T02:57:46+00:00"
+      "status": "approved",
+      "review": "Claude routine: dark green design, 15/99 correct, clean",
+      "created": "2026-12-08T02:57:46+00:00",
+      "reviewed": "2026-12-08T03:38:50+00:00"
     },
     {
       "id": "20261208-025823-tasbih",
@@ -7189,9 +7193,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-08T02:58:36+00:00"
+      "status": "approved",
+      "review": "Claude routine: countdown 30 to 1, salawat sign renders",
+      "created": "2026-12-08T02:58:36+00:00",
+      "reviewed": "2026-12-08T03:38:50+00:00"
     },
     {
       "id": "20261208-025925-quiz",
@@ -7239,9 +7244,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-08T02:59:35+00:00"
+      "status": "approved",
+      "review": "Claude routine: 5 questions render cleanly, timers ok; intro/answer frames not in sheet",
+      "created": "2026-12-08T02:59:35+00:00",
+      "reviewed": "2026-12-08T03:38:50+00:00"
     }
   ],
   "slots": {
