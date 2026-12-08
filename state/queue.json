@@ -6917,10 +6917,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: misty forest bg, Arabic and English clean, refs 17:23-27 match",
       "created": "2026-12-07T02:49:12+00:00",
-      "reviewed": "2026-12-07T03:38:33+00:00"
+      "reviewed": "2026-12-07T03:38:33+00:00",
+      "posted": "2026-12-08T23:04:15+00:00",
+      "ig_media_id": "17917237614484177",
+      "permalink": "https://www.instagram.com/reel/DgtI3rpCOxG/"
     },
     {
       "id": "20261207-025244-ayah",
@@ -8169,6 +8172,18 @@
       "reason": null,
       "posted": "2026-12-08T20:03:06+00:00",
       "late_min": 3
+    },
+    "2026-12-09 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261207-024849-ayah",
+      "title": "Surah Al-Isra 17:23-27 · Ahmed Al-Ajamy",
+      "tries": 1,
+      "started": "2026-12-08T23:00:20+00:00",
+      "at": "2026-12-09T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-08T23:04:15+00:00",
+      "late_min": 4
     }
   },
   "last_auto": "2026-12-08"
