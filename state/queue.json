@@ -7032,10 +7032,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: countdown 30 to 1 decreases, Kaaba and beads fine, no tofu",
       "created": "2026-12-07T02:55:03+00:00",
-      "reviewed": "2026-12-07T03:38:34+00:00"
+      "reviewed": "2026-12-07T03:38:34+00:00",
+      "posted": "2026-12-09T17:02:58+00:00",
+      "ig_media_id": "18457700764135848",
+      "permalink": "https://www.instagram.com/reel/DgvEXw2hgVK/"
     },
     {
       "id": "20261207-025637-quiz",
@@ -8414,6 +8417,18 @@
       "reason": null,
       "posted": "2026-12-09T14:07:35+00:00",
       "late_min": 7
+    },
+    "2026-12-09 18:00": {
+      "kind": "tasbih",
+      "status": "posted",
+      "id": "20261207-025453-tasbih",
+      "title": "33× Alhamdulillah",
+      "tries": 1,
+      "started": "2026-12-09T17:00:24+00:00",
+      "at": "2026-12-09T18:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-09T17:02:58+00:00",
+      "late_min": 2
     }
   },
   "last_auto": "2026-12-09"
