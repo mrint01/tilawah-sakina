@@ -7263,6 +7263,185 @@
       "review": "Claude routine: 5 questions render cleanly, timers ok; intro/answer frames not in sheet",
       "created": "2026-12-08T02:59:35+00:00",
       "reviewed": "2026-12-08T03:38:50+00:00"
+    },
+    {
+      "id": "20261209-024801-ayah",
+      "kind": "ayah",
+      "caption": "Exalt the name of your Lord, the Most High.\n\nSurah Al-A'la (The Most High) · 87:1-18\nRecited by Ahmed Al-Ajamy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #alala #alajamy",
+      "duration": 73.7,
+      "passage": [
+        87,
+        1
+      ],
+      "ref": "87:1-18",
+      "whole_surah": false,
+      "surah": "Al-A'la",
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Surah Al-A'la 87:1-18 · Ahmed Al-Ajamy",
+      "background": "night sky stars",
+      "cover": true,
+      "size_mb": 25.7,
+      "mean_volume_db": -15.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-09T02:48:14+00:00"
+    },
+    {
+      "id": "20261209-025114-ayah",
+      "kind": "ayah",
+      "caption": "The Most Merciful.\n\nSurah Ar-Rahman (The Beneficent) · 55:1-11\nRecited by Mishary Alafasy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #arrahman #alafasy",
+      "duration": 71.0,
+      "passage": [
+        55,
+        1
+      ],
+      "ref": "55:1-11",
+      "whole_surah": false,
+      "surah": "Ar-Rahman",
+      "reciter": "Mishary Alafasy",
+      "title": "Surah Ar-Rahman 55:1-11 · Mishary Alafasy",
+      "background": "snow mountains",
+      "cover": true,
+      "size_mb": 43.5,
+      "mean_volume_db": -21.7,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-09T02:51:31+00:00"
+    },
+    {
+      "id": "20261209-025151-dua",
+      "kind": "dua",
+      "caption": "Say this after your salah 🤍\n\nNone has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise and He is over all things omnipotent. O Allah, none can prevent what You have willed to bestow and none can bestow what You have willed to prevent, and no wealth or majesty can benefit anyone, as from You is all wealth and majesty.\n\nSahih al-Bukhari\n\nSave it and send it to someone you love 🤍\n\n#afterSalah #dua #adhkar #salah #islam",
+      "duration": 25.8,
+      "category": "after_salah",
+      "dua_id": 67,
+      "source": "Sahih al-Bukhari",
+      "title": "Dua after salah · None has the right to be worshipped except…",
+      "cover": true,
+      "size_mb": 1.8,
+      "mean_volume_db": -21.0,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-09T02:51:57+00:00"
+    },
+    {
+      "id": "20261209-025208-asma",
+      "kind": "asma",
+      "caption": "الْوَهَّابُ · Al Wahhaab\nThe Giver of All\n\nName 16 of 99. Follow so you don't miss the next one 🤍\n\n\"[Who say], \"Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower.\" (Ali 'Imran 3:8)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 20.8,
+      "number": 16,
+      "reciter": "Mishary Alafasy",
+      "title": "Name 16 of 99 · Al Wahhaab · The Giver of All",
+      "cover": true,
+      "size_mb": 1.4,
+      "mean_volume_db": -20.4,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-09T02:52:14+00:00"
+    },
+    {
+      "id": "20261209-025249-tasbih",
+      "kind": "tasbih",
+      "caption": "The Prophet ﷺ sought forgiveness more than 70 times a day. Repeat this 3 times for 100 🤍\n\n33× Astaghfirullah. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#astaghfirullah #istighfar #dhikr #tasbih #islam",
+      "duration": 60.0,
+      "set": "astaghfirullah",
+      "title": "33× Astaghfirullah",
+      "cover": true,
+      "size_mb": 4.9,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-09T02:52:57+00:00"
+    },
+    {
+      "id": "20261209-025515-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: medium.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Maryam · 2) Nuh · 3) Al-Waqi'ah · 4) Al-Insan · 5) Al-Muzzammil\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 110.3,
+      "level": "medium",
+      "questions": [
+        [
+          19,
+          87,
+          88
+        ],
+        [
+          71,
+          5,
+          6
+        ],
+        [
+          56,
+          41,
+          42
+        ],
+        [
+          76,
+          17,
+          18
+        ],
+        [
+          73,
+          6,
+          7
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · medium · Maryam, Nuh, Al-Waqi'ah, Al-Insan, Al-Muzzammil",
+      "cover": true,
+      "size_mb": 3.8,
+      "mean_volume_db": -23.4,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-09T02:55:25+00:00"
     }
   ],
   "slots": {
@@ -8186,5 +8365,5 @@
       "late_min": 4
     }
   },
-  "last_auto": "2026-12-08"
+  "last_auto": "2026-12-09"
 }
