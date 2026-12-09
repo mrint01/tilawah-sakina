@@ -3094,10 +3094,13 @@
       },
       "cover": true,
       "reciter": "Mishary Alafasy",
-      "status": "approved",
+      "status": "posted",
       "review": "approved by the owner (Nuh story reviewed in chat)",
       "created": "2026-11-27T12:22:29+00:00",
-      "reviewed": "2026-11-27T12:32:22+00:00"
+      "reviewed": "2026-11-27T12:32:22+00:00",
+      "posted": "2026-12-09T14:07:35+00:00",
+      "ig_media_id": "18136223917811965",
+      "permalink": "https://www.instagram.com/reel/DguwK1KuLtD/"
     },
     {
       "id": "20261127-122453-story",
@@ -8399,6 +8402,18 @@
       "reason": null,
       "posted": "2026-12-09T11:02:26+00:00",
       "late_min": 2
+    },
+    "2026-12-09 15:00": {
+      "kind": "story",
+      "status": "posted",
+      "id": "20261127-122153-story",
+      "title": "Stories of the Prophets 3/25 · Nuh · Part 3 of 3 · The Flood",
+      "tries": 1,
+      "started": "2026-12-09T14:00:21+00:00",
+      "at": "2026-12-09T15:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-09T14:07:35+00:00",
+      "late_min": 7
     }
   },
   "last_auto": "2026-12-09"
