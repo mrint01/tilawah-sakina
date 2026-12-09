@@ -7120,10 +7120,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: night sky bg, Arabic/English clean, refs 2:186-187 match",
       "created": "2026-12-08T02:53:49+00:00",
-      "reviewed": "2026-12-08T03:38:50+00:00"
+      "reviewed": "2026-12-08T03:38:50+00:00",
+      "posted": "2026-12-09T23:03:40+00:00",
+      "ig_media_id": "17957684403287042",
+      "permalink": "https://www.instagram.com/reel/DgvtoeNhpLY/"
     },
     {
       "id": "20261208-025654-ayah",
@@ -8443,6 +8446,18 @@
       "at": "2026-12-09T21:00:00+01:00",
       "reason": null,
       "posted": "2026-12-09T20:03:34+00:00",
+      "late_min": 3
+    },
+    "2026-12-10 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261208-025331-ayah",
+      "title": "Surah Al-Baqarah 2:186-187 · Maher Al-Muaiqly",
+      "tries": 1,
+      "started": "2026-12-09T23:00:22+00:00",
+      "at": "2026-12-10T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-09T23:03:40+00:00",
       "late_min": 3
     }
   },
