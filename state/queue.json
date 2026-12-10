@@ -7283,10 +7283,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: 5 questions render cleanly, timers ok; intro/answer frames not in sheet",
       "created": "2026-12-08T02:59:35+00:00",
-      "reviewed": "2026-12-08T03:38:50+00:00"
+      "reviewed": "2026-12-08T03:38:50+00:00",
+      "posted": "2026-12-10T20:03:51+00:00",
+      "ig_media_id": "18133268977699127",
+      "permalink": "https://www.instagram.com/reel/Dgx92TkvLOU/"
     },
     {
       "id": "20261209-024801-ayah",
@@ -8658,6 +8661,18 @@
       "reason": null,
       "posted": "2026-12-10T17:04:16+00:00",
       "late_min": 4
+    },
+    "2026-12-10 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261208-025925-quiz",
+      "title": "Guess the surah · easy · Al-Buruj, Al-Balad, An-Nasr, Ash-Shams, Ad-Duhaa",
+      "tries": 1,
+      "started": "2026-12-10T20:00:20+00:00",
+      "at": "2026-12-10T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-10T20:03:51+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-10"
