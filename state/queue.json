@@ -7364,10 +7364,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all frames render cleanly, checks true, layout correct",
       "created": "2026-12-09T02:51:57+00:00",
-      "reviewed": "2026-12-09T03:38:40+00:00"
+      "reviewed": "2026-12-09T03:38:40+00:00",
+      "posted": "2026-12-10T05:02:24+00:00",
+      "ig_media_id": "17917475793576067",
+      "permalink": "https://www.instagram.com/reel/DgwWu9TtMvg/"
     },
     {
       "id": "20261209-025208-asma",
@@ -8613,6 +8616,18 @@
       "reason": null,
       "posted": "2026-12-09T23:03:40+00:00",
       "late_min": 3
+    },
+    "2026-12-10 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261209-025151-dua",
+      "title": "Dua after salah · None has the right to be worshipped except…",
+      "tries": 1,
+      "started": "2026-12-10T05:00:21+00:00",
+      "at": "2026-12-10T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-10T05:02:24+00:00",
+      "late_min": 2
     }
   },
   "last_auto": "2026-12-10"
