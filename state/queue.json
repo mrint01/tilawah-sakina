@@ -7493,9 +7493,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-10T02:57:59+00:00"
+      "status": "approved",
+      "review": "Claude routine: flowers meadow background, Arabic/English clean, refs match",
+      "created": "2026-12-10T02:57:59+00:00",
+      "reviewed": "2026-12-10T03:38:29+00:00"
     },
     {
       "id": "20261210-025849-dua",
@@ -7517,9 +7518,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-10T02:58:59+00:00"
+      "status": "approved",
+      "review": "Claude routine: text inside arch, Arabic clean",
+      "created": "2026-12-10T02:58:59+00:00",
+      "reviewed": "2026-12-10T03:38:29+00:00"
     },
     {
       "id": "20261210-025908-asma",
@@ -7540,9 +7542,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-10T02:59:14+00:00"
+      "status": "approved",
+      "review": "Claude routine: dark green, 17/99, 17 dots filled",
+      "created": "2026-12-10T02:59:14+00:00",
+      "reviewed": "2026-12-10T03:38:29+00:00"
     },
     {
       "id": "20261210-025959-tasbih",
@@ -7562,9 +7565,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-10T03:00:09+00:00"
+      "status": "approved",
+      "review": "Claude routine: countdown 30..1 decreasing, Kaaba ok",
+      "created": "2026-12-10T03:00:09+00:00",
+      "reviewed": "2026-12-10T03:38:29+00:00"
     },
     {
       "id": "20261210-030122-quiz",
@@ -7612,9 +7616,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-10T03:01:36+00:00"
+      "status": "approved",
+      "review": "Claude routine: answer frame green C Al-Infitar, layout clean",
+      "created": "2026-12-10T03:01:36+00:00",
+      "reviewed": "2026-12-10T03:38:29+00:00"
     }
   ],
   "slots": {
