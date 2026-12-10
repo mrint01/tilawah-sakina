@@ -967,14 +967,18 @@
     "2026-12-09": {
       "followers": 98,
       "posts_total": 98,
-      "views": 21,
-      "reach": 21,
-      "likes": 4,
+      "views": 752,
+      "reach": 623,
+      "likes": 87,
       "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "total_interactions": 4
+      "shares": 1,
+      "saves": 3,
+      "total_interactions": 93
+    },
+    "2026-12-10": {
+      "followers": 97,
+      "posts_total": 102
     }
   },
-  "updated": "2026-12-09T11:59:32+00:00"
+  "updated": "2026-12-10T03:41:24+00:00"
 }
