@@ -7203,10 +7203,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: dark green design, 15/99 correct, clean",
       "created": "2026-12-08T02:57:46+00:00",
-      "reviewed": "2026-12-08T03:38:50+00:00"
+      "reviewed": "2026-12-08T03:38:50+00:00",
+      "posted": "2026-12-10T11:02:31+00:00",
+      "ig_media_id": "17999106804024147",
+      "permalink": "https://www.instagram.com/reel/Dgw_9BxMXA1/"
     },
     {
       "id": "20261208-025823-tasbih",
@@ -8627,6 +8630,18 @@
       "at": "2026-12-10T06:00:00+01:00",
       "reason": null,
       "posted": "2026-12-10T05:02:24+00:00",
+      "late_min": 2
+    },
+    "2026-12-10 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261208-025741-asma",
+      "title": "Name 15 of 99 · Al Qahhaar · The Subduer",
+      "tries": 1,
+      "started": "2026-12-10T11:00:25+00:00",
+      "at": "2026-12-10T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-10T11:02:31+00:00",
       "late_min": 2
     }
   },
