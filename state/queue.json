@@ -7354,10 +7354,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all frames render cleanly, checks true, layout correct",
       "created": "2026-12-09T02:51:31+00:00",
-      "reviewed": "2026-12-09T03:38:40+00:00"
+      "reviewed": "2026-12-09T03:38:40+00:00",
+      "posted": "2026-12-11T23:04:04+00:00",
+      "ig_media_id": "18106127666559176",
+      "permalink": "https://www.instagram.com/reel/Dg03RNNCBmO/"
     },
     {
       "id": "20261209-025151-dua",
@@ -8902,6 +8905,18 @@
       "reason": null,
       "posted": "2026-12-11T20:03:12+00:00",
       "late_min": 3
+    },
+    "2026-12-12 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261209-025114-ayah",
+      "title": "Surah Ar-Rahman 55:1-11 · Mishary Alafasy",
+      "tries": 1,
+      "started": "2026-12-11T23:00:19+00:00",
+      "at": "2026-12-12T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-11T23:04:04+00:00",
+      "late_min": 4
     }
   },
   "last_auto": "2026-12-11"
