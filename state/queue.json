@@ -7179,10 +7179,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: text inside arch, all frames clean",
       "created": "2026-12-08T02:57:31+00:00",
-      "reviewed": "2026-12-08T03:38:50+00:00"
+      "reviewed": "2026-12-08T03:38:50+00:00",
+      "posted": "2026-12-11T05:02:58+00:00",
+      "ig_media_id": "17914690407597593",
+      "permalink": "https://www.instagram.com/reel/Dgy7luMgNva/"
     },
     {
       "id": "20261208-025741-asma",
@@ -8842,6 +8845,18 @@
       "reason": null,
       "posted": "2026-12-10T23:04:03+00:00",
       "late_min": 4
+    },
+    "2026-12-11 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261208-025726-dua",
+      "title": "Morning adhkar · Allah is Sufficient for me, none has the…",
+      "tries": 1,
+      "started": "2026-12-11T05:00:26+00:00",
+      "at": "2026-12-11T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-11T05:02:58+00:00",
+      "late_min": 2
     }
   },
   "last_auto": "2026-12-11"
