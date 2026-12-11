@@ -7662,9 +7662,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-11T02:48:53+00:00"
+      "status": "rejected",
+      "review": "Claude routine: ocean-waves background shows people (surfers from above) in frames 3 and 4",
+      "created": "2026-12-11T02:48:53+00:00",
+      "reviewed": "2026-12-11T03:38:36+00:00"
     },
     {
       "id": "20261211-024922-dua",
@@ -7686,9 +7687,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-11T02:49:30+00:00"
+      "status": "approved",
+      "review": "Claude routine: arch, Arabic and English render cleanly, text inside arch",
+      "created": "2026-12-11T02:49:30+00:00",
+      "reviewed": "2026-12-11T03:38:36+00:00"
     },
     {
       "id": "20261211-024941-asma",
@@ -7709,9 +7711,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-11T02:49:46+00:00"
+      "status": "approved",
+      "review": "Claude routine: dark green design, 18/99 dots correct, Arabic fine",
+      "created": "2026-12-11T02:49:46+00:00",
+      "reviewed": "2026-12-11T03:38:36+00:00"
     },
     {
       "id": "20261211-025031-tasbih",
@@ -7731,9 +7734,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-11T02:50:41+00:00"
+      "status": "approved",
+      "review": "Claude routine: countdown decreases 30 to 1, Kaaba and Arabic render fine",
+      "created": "2026-12-11T02:50:41+00:00",
+      "reviewed": "2026-12-11T03:38:36+00:00"
     },
     {
       "id": "20261211-025159-quiz",
@@ -7781,9 +7785,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-11T02:52:11+00:00"
+      "status": "approved",
+      "review": "Claude routine: dots, timer, A-D boxes and answer frames all correct",
+      "created": "2026-12-11T02:52:11+00:00",
+      "reviewed": "2026-12-11T03:38:36+00:00"
     }
   ],
   "slots": {
