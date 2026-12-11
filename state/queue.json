@@ -7406,10 +7406,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all frames render cleanly, checks true, layout correct",
       "created": "2026-12-09T02:52:14+00:00",
-      "reviewed": "2026-12-09T03:38:40+00:00"
+      "reviewed": "2026-12-09T03:38:40+00:00",
+      "posted": "2026-12-11T11:02:44+00:00",
+      "ig_media_id": "18135665030171533",
+      "permalink": "https://www.instagram.com/reel/DgzkvXBCZj8/"
     },
     {
       "id": "20261209-025249-tasbih",
@@ -8856,6 +8859,18 @@
       "at": "2026-12-11T06:00:00+01:00",
       "reason": null,
       "posted": "2026-12-11T05:02:58+00:00",
+      "late_min": 2
+    },
+    "2026-12-11 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261209-025208-asma",
+      "title": "Name 16 of 99 · Al Wahhaab · The Giver of All",
+      "tries": 1,
+      "started": "2026-12-11T11:00:22+00:00",
+      "at": "2026-12-11T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-11T11:02:44+00:00",
       "late_min": 2
     }
   },
