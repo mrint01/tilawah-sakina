@@ -7635,6 +7635,155 @@
       "review": "Claude routine: answer frame green C Al-Infitar, layout clean",
       "created": "2026-12-10T03:01:36+00:00",
       "reviewed": "2026-12-10T03:38:29+00:00"
+    },
+    {
+      "id": "20261211-024832-ayah",
+      "kind": "ayah",
+      "caption": "Allāh is the Light of the heavens and the earth.\n\nSurah An-Nur (The Light) · 24:35-36\nRecited by Ahmed Al-Ajamy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #annur #alajamy",
+      "duration": 84.2,
+      "passage": [
+        24,
+        35
+      ],
+      "ref": "24:35-36",
+      "whole_surah": false,
+      "surah": "An-Nur",
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Surah An-Nur 24:35-36 · Ahmed Al-Ajamy",
+      "background": "ocean waves",
+      "cover": true,
+      "size_mb": 45.4,
+      "mean_volume_db": -16.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-11T02:48:53+00:00"
+    },
+    {
+      "id": "20261211-024922-dua",
+      "kind": "dua",
+      "caption": "Say this after your salah 🤍\n\nO Allah, I ask You for knowledge which is beneficial and sustenance which is good, and deeds which are acceptable.\n\nIbn Majah\n\nSave it and send it to someone you love 🤍\n\n#afterSalah #dua #adhkar #salah #islam",
+      "duration": 32.0,
+      "category": "after_salah",
+      "dua_id": 73,
+      "source": "Ibn Majah",
+      "title": "Dua after salah · O Allah, I ask You for knowledge which is…",
+      "cover": true,
+      "size_mb": 1.7,
+      "mean_volume_db": -26.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-11T02:49:30+00:00"
+    },
+    {
+      "id": "20261211-024941-asma",
+      "kind": "asma",
+      "caption": "الْفَتَّاحُ · Al Fattaah\nThe Opener\n\nName 18 of 99. Follow so you don't miss the next one 🤍\n\n\"Say, \"Our Lord will bring us together; then He will judge between us in truth. And He is the Knowing Judge.\"\" (Saba 34:26)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 14.3,
+      "number": 18,
+      "reciter": "Mishary Alafasy",
+      "title": "Name 18 of 99 · Al Fattaah · The Opener",
+      "cover": true,
+      "size_mb": 1.0,
+      "mean_volume_db": -23.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-11T02:49:46+00:00"
+    },
+    {
+      "id": "20261211-025031-tasbih",
+      "kind": "tasbih",
+      "caption": "33 Allahu Akbar after your salah. One minute with your Lord 🤍\n\n33× Allahu Akbar. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#allahuakbar #dhikr #tasbih #aftersalah #islam",
+      "duration": 60.0,
+      "set": "allahuakbar",
+      "title": "33× Allahu Akbar",
+      "cover": true,
+      "size_mb": 4.9,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-11T02:50:41+00:00"
+    },
+    {
+      "id": "20261211-025159-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: hard.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Al-Kafirun · 2) At-Tur · 3) Al-Ma'arij · 4) An-Najm · 5) Az-Zalzalah\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 91.7,
+      "level": "hard",
+      "questions": [
+        [
+          109,
+          1,
+          2
+        ],
+        [
+          52,
+          7,
+          8
+        ],
+        [
+          70,
+          36,
+          37
+        ],
+        [
+          53,
+          16,
+          17
+        ],
+        [
+          99,
+          1,
+          2
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · hard · Al-Kafirun, At-Tur, Al-Ma'arij, An-Najm, Az-Zalzalah",
+      "cover": true,
+      "size_mb": 3.1,
+      "mean_volume_db": -23.2,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-11T02:52:11+00:00"
     }
   ],
   "slots": {
@@ -8690,5 +8839,5 @@
       "late_min": 4
     }
   },
-  "last_auto": "2026-12-10"
+  "last_auto": "2026-12-11"
 }
