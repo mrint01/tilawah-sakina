@@ -7575,10 +7575,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: dark green, 17/99, 17 dots filled",
       "created": "2026-12-10T02:59:14+00:00",
-      "reviewed": "2026-12-10T03:38:29+00:00"
+      "reviewed": "2026-12-10T03:38:29+00:00",
+      "posted": "2026-12-12T11:02:33+00:00",
+      "ig_media_id": "17959592028340147",
+      "permalink": "https://www.instagram.com/reel/Dg2JjaOiEsr/"
     },
     {
       "id": "20261210-025959-tasbih",
@@ -9116,6 +9119,18 @@
       "at": "2026-12-12T06:00:00+01:00",
       "reason": null,
       "posted": "2026-12-12T05:02:50+00:00",
+      "late_min": 2
+    },
+    "2026-12-12 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261210-025908-asma",
+      "title": "Name 17 of 99 · Ar Razzaaq · The Sustainer",
+      "tries": 1,
+      "started": "2026-12-12T11:00:25+00:00",
+      "at": "2026-12-12T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-12T11:02:33+00:00",
       "late_min": 2
     }
   },
