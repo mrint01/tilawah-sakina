@@ -7804,6 +7804,185 @@
       "review": "Claude routine: dots, timer, A-D boxes and answer frames all correct",
       "created": "2026-12-11T02:52:11+00:00",
       "reviewed": "2026-12-11T03:38:36+00:00"
+    },
+    {
+      "id": "20261212-024929-ayah",
+      "kind": "ayah",
+      "caption": "O you who wraps himself [in clothing].\n\nSurah Al-Muzzammil (The Enshrouded One) · 73:1-11\nRecited by Ahmed Al-Ajamy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #almuzzammil #alajamy",
+      "duration": 71.4,
+      "passage": [
+        73,
+        1
+      ],
+      "ref": "73:1-11",
+      "whole_surah": false,
+      "surah": "Al-Muzzammil",
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Surah Al-Muzzammil 73:1-11 · Ahmed Al-Ajamy",
+      "background": "rain leaves",
+      "cover": true,
+      "size_mb": 37.1,
+      "mean_volume_db": -14.8,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-12T02:49:44+00:00"
+    },
+    {
+      "id": "20261212-025250-ayah",
+      "kind": "ayah",
+      "caption": "And [mention] the man of the fish [i.e., Jonah], when he went off in anger and thought that We would not decree [anything] upon him.\n\nSurah Al-Anbya (The Prophets) · 21:87-90\nRecited by Mishary Alafasy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #alanbya #alafasy",
+      "duration": 75.0,
+      "passage": [
+        21,
+        87
+      ],
+      "ref": "21:87-90",
+      "whole_surah": false,
+      "surah": "Al-Anbya",
+      "reciter": "Mishary Alafasy",
+      "title": "Surah Al-Anbya 21:87-90 · Mishary Alafasy",
+      "background": "forest sunlight",
+      "cover": true,
+      "size_mb": 41.4,
+      "mean_volume_db": -20.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-12T02:53:06+00:00"
+    },
+    {
+      "id": "20261212-025329-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nWe rise upon the fitrah of Islam, and the word of pure faith, and upon the religion of our Prophet Muhammad and the religion of our forefather Ibraheem, who was a Muslim and of true faith and was not of those who associate others with Allah.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 25.8,
+      "category": "morning",
+      "dua_id": 90,
+      "source": "Hisn al-Muslim",
+      "title": "Morning adhkar · We rise upon the fitrah of Islam, and the…",
+      "cover": true,
+      "size_mb": 1.9,
+      "mean_volume_db": -20.7,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-12T02:53:36+00:00"
+    },
+    {
+      "id": "20261212-025927-asma",
+      "kind": "asma",
+      "caption": "اَلْعَلِيْمُ · Al 'Aleem\nThe Knower of all\n\nName 19 of 99. Follow so you don't miss the next one 🤍\n\n\"They said, \"Exalted are You; we have no knowledge except what You have taught us. Indeed, it is You who is the Knowing, the Wise.\"\" (Al-Baqarah 2:32)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 14.9,
+      "number": 19,
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Name 19 of 99 · Al 'Aleem · The Knower of all",
+      "cover": true,
+      "size_mb": 1.0,
+      "mean_volume_db": -21.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-12T02:59:31+00:00"
+    },
+    {
+      "id": "20261212-030009-tasbih",
+      "kind": "tasbih",
+      "caption": "Say it 100 times and your sins are wiped away, even if they are like the foam of the sea (Bukhari). Repeat this 3 times 🤍\n\n33× SubhanAllahi wa bihamdihi. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#dhikr #subhanallah #tasbih #islam #sunnah",
+      "duration": 60.0,
+      "set": "wabihamdihi",
+      "title": "33× SubhanAllahi wa bihamdihi",
+      "cover": true,
+      "size_mb": 4.9,
+      "mean_volume_db": -40.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-12T03:00:18+00:00"
+    },
+    {
+      "id": "20261212-030205-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: medium.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Ar-Rahman · 2) Al-Muzzammil · 3) Al-Waqi'ah · 4) Al-Insan · 5) Nuh\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 100.1,
+      "level": "medium",
+      "questions": [
+        [
+          55,
+          65,
+          66
+        ],
+        [
+          73,
+          2,
+          3
+        ],
+        [
+          56,
+          38,
+          39
+        ],
+        [
+          76,
+          25,
+          26
+        ],
+        [
+          71,
+          16,
+          17
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · medium · Ar-Rahman, Al-Muzzammil, Al-Waqi'ah, Al-Insan, Nuh",
+      "cover": true,
+      "size_mb": 3.4,
+      "mean_volume_db": -23.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-12T03:02:15+00:00"
     }
   ],
   "slots": {
@@ -8919,5 +9098,5 @@
       "late_min": 4
     }
   },
-  "last_auto": "2026-12-11"
+  "last_auto": "2026-12-12"
 }
